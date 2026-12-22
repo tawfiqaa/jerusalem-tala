@@ -1,0 +1,322 @@
+[
+  {
+    "id": "huji-mount-scopus",
+    "type": "campus",
+    "name": {
+      "he": "האוניברסיטה העברית – הר הצופים",
+      "ar": "الجامعة العبرية – جبل المشارف",
+      "en": "Hebrew University – Mount Scopus"
+    },
+    "area": {
+      "he": "קמפוס אקדמי",
+      "ar": "حرم جامعي",
+      "en": "University Campus"
+    },
+    "lat": 31.7926,
+    "lng": 35.2439
+  },
+  {
+    "id": "huji-givat-ram",
+    "type": "campus",
+    "name": {
+      "he": "האוניברסיטה העברית – גבעת רם (ספרא)",
+      "ar": "الجامعة العبرية – غفعات رام",
+      "en": "Hebrew University – Givat Ram (Safra)"
+    },
+    "area": {
+      "he": "קמפוס אקדמי",
+      "ar": "حرم جامعي",
+      "en": "University Campus"
+    },
+    "lat": 31.7767,
+    "lng": 35.1977
+  },
+  {
+    "id": "huji-ein-kerem",
+    "type": "campus",
+    "name": {
+      "he": "האוניברסיטה העברית – קמפוס עין כרם",
+      "ar": "الجامعة العبرية – حرم عين كارم",
+      "en": "Hebrew University – Ein Kerem Campus"
+    },
+    "area": {
+      "he": "קמפוס רפואה",
+      "ar": "الحرم الطبي",
+      "en": "Medical Campus"
+    },
+    "lat": 31.7652,
+    "lng": 35.1501
+  },
+  {
+    "id": "bezalel-center",
+    "type": "campus",
+    "name": {
+      "he": "אקדמיית בצלאל – מרכז העיר",
+      "ar": "أكاديمية بتسلئيل – وسط المدينة",
+      "en": "Bezalel Academy – City Center"
+    },
+    "area": {
+      "he": "קמפוס חדש",
+      "ar": "حرم جامعي",
+      "en": "Art & Design Campus"
+    },
+    "lat": 31.7819,
+    "lng": 35.2225
+  },
+  {
+    "id": "hadassah-college",
+    "type": "campus",
+    "name": {
+      "he": "המכללה האקדמית הדסה – הנביאים",
+      "ar": "كلية هداسا الأكاديمية",
+      "en": "Hadassah Academic College"
+    },
+    "area": {
+      "he": "מרכז העיר",
+      "ar": "وسط المدينة",
+      "en": "City Center"
+    },
+    "lat": 31.7847,
+    "lng": 35.2229
+  },
+  {
+    "id": "jct-lev",
+    "type": "campus",
+    "name": {
+      "he": "המרכז האקדמי לב (מכון לב)",
+      "ar": "المركز الأكاديمي ليف",
+      "en": "Jerusalem College of Technology (Lev)"
+    },
+    "area": {
+      "he": "גבעת מרדכי",
+      "ar": "غفعات مردخاي",
+      "en": "Givat Mordechai"
+    },
+    "lat": 31.7651,
+    "lng": 35.1912
+  },
+  {
+    "id": "azrieli-college",
+    "type": "campus",
+    "name": {
+      "he": "עזריאלי – מכללה להנדסה",
+      "ar": "كلية عزرائيلي للهندسة",
+      "en": "Azrieli College of Engineering"
+    },
+    "area": {
+      "he": "בית הכרם / רמת בית הכרם",
+      "ar": "بيت هكيرم",
+      "en": "Beit HaKerem"
+    },
+    "lat": 31.7691,
+    "lng": 35.1939
+  },
+  {
+    "id": "david-yellin",
+    "type": "campus",
+    "name": {
+      "he": "המכללה האקדמית לחינוך דוד ילין",
+      "ar": "كلية دافيد يلين للتربية",
+      "en": "David Yellin Academic College"
+    },
+    "area": {
+      "he": "בית הכרם",
+      "ar": "بيت هكيرم",
+      "en": "Beit HaKerem"
+    },
+    "lat": 31.7788,
+    "lng": 35.1887
+  },
+  {
+    "id": "city-center",
+    "type": "neighborhood",
+    "name": {
+      "he": "מרכז העיר – כיכר ציון / יפו",
+      "ar": "وسط المدينة – شارع يافا",
+      "en": "City Center – Zion Sq / Jaffa St"
+    },
+    "area": {
+      "he": "מרכז",
+      "ar": "المركز",
+      "en": "Central"
+    },
+    "lat": 31.7819,
+    "lng": 35.2191
+  },
+  {
+    "id": "nachlaot-shuk",
+    "type": "neighborhood",
+    "name": {
+      "he": "נחלאות ושוק מחנה יהודה",
+      "ar": "نحلاؤوت وسوق محني يهودا",
+      "en": "Nachlaot & Mahane Yehuda"
+    },
+    "area": {
+      "he": "מרכז-מערב",
+      "ar": "وسط غرب",
+      "en": "Central West"
+    },
+    "lat": 31.7848,
+    "lng": 35.2122
+  },
+  {
+    "id": "rehavia",
+    "type": "neighborhood",
+    "name": {
+      "he": "רחביה",
+      "ar": "رحافيا",
+      "en": "Rehavia"
+    },
+    "area": {
+      "he": "מרכז",
+      "ar": "المركز",
+      "en": "Central"
+    },
+    "lat": 31.7745,
+    "lng": 35.2121
+  },
+  {
+    "id": "german-colony",
+    "type": "neighborhood",
+    "name": {
+      "he": "המושבה הגרמנית – עמק רפאים",
+      "ar": "المستعمرة الألمانية – عيمك رفائيم",
+      "en": "German Colony – Emek Refaim"
+    },
+    "area": {
+      "he": "דרום-מרכז",
+      "ar": "جنوب المركز",
+      "en": "South Central"
+    },
+    "lat": 31.7634,
+    "lng": 35.2186
+  },
+  {
+    "id": "baka",
+    "type": "neighborhood",
+    "name": {
+      "he": "בקעה – דרך בית לחם",
+      "ar": "البقعة – طريق بيت لحم",
+      "en": "Baka – Derech Beit Lechem"
+    },
+    "area": {
+      "he": "דרום",
+      "ar": "الجنوب",
+      "en": "South"
+    },
+    "lat": 31.7582,
+    "lng": 35.2194
+  },
+  {
+    "id": "old-city-jaffa-gate",
+    "type": "neighborhood",
+    "name": {
+      "he": "העיר העתיקה – שער יפו",
+      "ar": "البلدة القديمة – باب الخليل",
+      "en": "Old City – Jaffa Gate"
+    },
+    "area": {
+      "he": "העיר העתיקה",
+      "ar": "البلدة القديمة",
+      "en": "Old City"
+    },
+    "lat": 31.7766,
+    "lng": 35.2277
+  },
+  {
+    "id": "central-station",
+    "type": "neighborhood",
+    "name": {
+      "he": "תחנה מרכזית / רכבת יצחק נבון",
+      "ar": "المحطة المركزية / محطة القطار",
+      "en": "Central Bus & Navon Train Station"
+    },
+    "area": {
+      "he": "הכניסה לעיר",
+      "ar": "مدخل المدينة",
+      "en": "City Entrance"
+    },
+    "lat": 31.7891,
+    "lng": 35.2030
+  },
+  {
+    "id": "french-hill",
+    "type": "neighborhood",
+    "name": {
+      "he": "הגבעה הצרפתית",
+      "ar": "التلة الفرنسية",
+      "en": "French Hill"
+    },
+    "area": {
+      "he": "צפון",
+      "ar": "الشمال",
+      "en": "North"
+    },
+    "lat": 31.8042,
+    "lng": 35.2389
+  },
+  {
+    "id": "beit-hakerem",
+    "type": "neighborhood",
+    "name": {
+      "he": "בית הכרם",
+      "ar": "بيت هكيرم",
+      "en": "Beit HaKerem"
+    },
+    "area": {
+      "he": "מערב",
+      "ar": "الغرب",
+      "en": "West"
+    },
+    "lat": 31.7803,
+    "lng": 35.1869
+  },
+  {
+    "id": "talpiot",
+    "type": "neighborhood",
+    "name": {
+      "he": "תלפיות",
+      "ar": "تلبيوت",
+      "en": "Talpiot"
+    },
+    "area": {
+      "he": "דרום",
+      "ar": "الجنوب",
+      "en": "South"
+    },
+    "lat": 31.7512,
+    "lng": 35.2179
+  },
+  {
+    "id": "ein-kerem-village",
+    "type": "neighborhood",
+    "name": {
+      "he": "עין כרם (הכפר)",
+      "ar": "قرية عين كارم",
+      "en": "Ein Kerem Village"
+    },
+    "area": {
+      "he": "דרום-מערב",
+      "ar": "الجنوب الغربي",
+      "en": "Southwest"
+    },
+    "lat": 31.7669,
+    "lng": 35.1617
+  },
+  {
+    "id": "armon-hanetziv",
+    "type": "neighborhood",
+    "name": {
+      "he": "ארמון הנציב",
+      "ar": "أرمون هنتسيف",
+      "en": "Armon HaNetziv"
+    },
+    "area": {
+      "he": "דרום-מזרח",
+      "ar": "الجنوب الشرقي",
+      "en": "Southeast"
+    },
+    "lat": 31.7536,
+    "lng": 35.2356
+  }
+]

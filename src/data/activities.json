@@ -1,0 +1,3503 @@
+[
+  {
+    "id": "mahane-yehuda-shuk",
+    "name": {
+      "he": "שוק מחנה יהודה – טעימות ואווירה",
+      "ar": "سوق محني يهودا – تذوق وأجواء",
+      "en": "Mahane Yehuda Market – Street Food Stroll"
+    },
+    "description": {
+      "he": "שיטוט בסמטאות השוק התוססות של ירושלים, דוכני תבלינים, מאפים חמים, מיצים טבעיים ואוכל רחוב מקומי. מתאים להפסקה קצרה או לבילוי ערב.",
+      "ar": "جولة في أزقة سوق القدس الحيوي بين التوابل والمخبوزات الطازجة والعصائر الطبيعية وأطعمة الشارع المحلية.",
+      "en": "Stroll through Jerusalem's vibrant open-air market alleys with spices, fresh baked goods, juices, and affordable local street food."
+    },
+    "category": "food",
+    "neighborhood": { "he": "מחנה יהודה", "ar": "محني يهودا", "en": "Mahane Yehuda" },
+    "address": { "he": "רחוב אגריפס / עץ חיים, ירושלים", "ar": "شارع أغريباس / عيتس حاييم، القدس", "en": "Agrippas St / Etz Chaim St, Jerusalem" },
+    "lat": 31.7850,
+    "lng": 35.2122,
+    "estimatedPrice": 35,
+    "priceVerifiedNote": {
+      "he": "הערכה למנת אוכל רחוב ושתייה (הכניסה לשוק חינם)",
+      "ar": "تقدير لوجبة سريعة ومشروب (الدخول للسوق مجاني)",
+      "en": "Estimated for a street-food bite & drink (market entry is free)"
+    },
+    "durationMinutes": 60,
+    "suitableFor": ["alone", "couple", "friends", "family", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "08:00", "close": "23:00" },
+        "1": { "open": "08:00", "close": "23:00" },
+        "2": { "open": "08:00", "close": "23:00" },
+        "3": { "open": "08:00", "close": "23:30" },
+        "4": { "open": "08:00", "close": "23:59" },
+        "5": { "open": "07:30", "close": "15:00" },
+        "6": null
+      },
+      "note": {
+        "he": "שעות משוערות; דוכני היום נסגרים לקראת 19:00 ובערבים פועלים ברים ומסעדות (סגור בשבת).",
+        "ar": "ساعات تقريبية؛ الأكشاك النهارية تغلق مساءً والمطاعم تستمر ليلاً (مغلق السبت).",
+        "en": "Approximate hours; daytime stalls wind down around 19:00 while bars & eateries open at night (closed Shabbat)."
+      }
+    },
+    "setting": "both",
+    "image": "/images/mahane_yehuda.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7850,35.2122",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה מראש", "ar": "لا حاجة للحجز المسبق", "en": "No reservation needed" }
+    },
+    "studentDiscount": null,
+    "tags": ["lively", "street-food", "light-rail"]
+  },
+  {
+    "id": "rachmo-restaurant",
+    "name": {
+      "he": "מסעדת רחמו – אוכל ביתי ירושלמי",
+      "ar": "مطعم رحمو – مأكولات مقدسية بيتية",
+      "en": "Rachmo Restaurant – Classic Jerusalem Home Cooking"
+    },
+    "description": {
+      "he": "מוסד ירושלמי ותיק ליד שוק מחנה יהודה עם תבשילים חמים, אורז ושעועית, קובה ומג'דרה במחירים נגישים לסטודנטים.",
+      "ar": "مطعم مقدسي عريق قرب سوق محني يهودا يقدم أطباقاً بيتية دافئة وأرزاً وفاصولياء وكبة بأسعار مناسبة للطلاب.",
+      "en": "Longstanding Jerusalem institution near the Shuk serving comforting stews, rice & beans, kubbeh, and mujadara at student-friendly prices."
+    },
+    "category": "food",
+    "neighborhood": { "he": "מחנה יהודה", "ar": "محني يهودا", "en": "Mahane Yehuda" },
+    "address": { "he": "האשכול 5, ירושלים", "ar": "هاشكول 5، القدس", "en": "5 HaEshkol St, Jerusalem" },
+    "lat": 31.7844,
+    "lng": 35.2130,
+    "estimatedPrice": 48,
+    "priceVerifiedNote": {
+      "he": "מחיר משוער לצלחת עיקרית; יש לבדוק תפריט עדכני במקום",
+      "ar": "سعر تقديري لوجبة رئيسية؛ يُنصح بالتحقق في المكان",
+      "en": "Estimated price per main dish; verify current menu on site"
+    },
+    "durationMinutes": 45,
+    "suitableFor": ["alone", "friends", "family", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "10:30", "close": "17:00" },
+        "1": { "open": "10:30", "close": "17:00" },
+        "2": { "open": "10:30", "close": "17:00" },
+        "3": { "open": "10:30", "close": "17:00" },
+        "4": { "open": "10:30", "close": "17:00" },
+        "5": { "open": "09:30", "close": "14:00" },
+        "6": null
+      },
+      "note": {
+        "he": "שעות פעילות משוערות (בעיקר לצהריים, סגור בשבת).",
+        "ar": "ساعات عمل تقريبية (وجبات غداء أساساً، مغلق السبت).",
+        "en": "Approximate daytime lunch hours (closed Saturday)."
+      }
+    },
+    "setting": "indoor",
+    "image": "/images/jerusalem_food.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7844,35.2130",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "ישיבה על בסיס מקום פנוי", "ar": "بدون حجز مسبق", "en": "Walk-in seating" }
+    },
+    "studentDiscount": null,
+    "tags": ["budget", "kosher", "local-classic"]
+  },
+  {
+    "id": "azura-shuk",
+    "name": {
+      "he": "מסעדת עזורה (השוק העיראקי)",
+      "ar": "مطعم عزورة (السوق العراقي)",
+      "en": "Azura – Traditional Slow-Cooked Stew House"
+    },
+    "description": {
+      "he": "תבשילים מסורתיים על פתיליות בלב השוק העיראקי – ממולאים, סופריטו וחומוס חם באווירה ירושלמית אותנטית.",
+      "ar": "أطباق تقليدية مطهوة ببطء في قلب السوق العراقي مثل المحاشي والسوفريتو والحمص الدافئ.",
+      "en": "Iconic Iraqi-market kitchen famous for slow-cooked stews, stuffed vegetables, sofrito, and warm hummus."
+    },
+    "category": "food",
+    "neighborhood": { "he": "מחנה יהודה", "ar": "محني يهودا", "en": "Mahane Yehuda" },
+    "address": { "he": "האשכול 4, שוק מחנה יהודה, ירושלים", "ar": "هاشكول 4، سوق محني يهودا، القدس", "en": "4 HaEshkol St, Mahane Yehuda, Jerusalem" },
+    "lat": 31.7846,
+    "lng": 35.2128,
+    "estimatedPrice": 80,
+    "priceVerifiedNote": {
+      "he": "מחיר משוער לסועד לארוחה מלאה",
+      "ar": "سعر تقديري للشخص لوجبة كاملة",
+      "en": "Estimated cost per person for a full meal"
+    },
+    "durationMinutes": 60,
+    "suitableFor": ["couple", "friends", "family"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "11:00", "close": "16:30" },
+        "1": { "open": "11:00", "close": "16:30" },
+        "2": { "open": "11:00", "close": "16:30" },
+        "3": { "open": "11:00", "close": "16:30" },
+        "4": { "open": "11:00", "close": "17:00" },
+        "5": { "open": "10:30", "close": "14:30" },
+        "6": null
+      },
+      "note": {
+        "he": "שעות משוערות; ייתכן עומס בשעות הצהריים (סגור בשבת).",
+        "ar": "ساعات تقريبية؛ قد يكون مزدحماً وقت الغداء (مغلق السبت).",
+        "en": "Approximate hours; lunch hours can be busy (closed Saturday)."
+      }
+    },
+    "setting": "both",
+    "image": "/images/jerusalem_food.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7846,35.2128",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "לרוב ללא הזמנה מראש, מומלץ להגיע מוקדם", "ar": "عادة بدون حجز، يُفضل الوصول مبكراً", "en": "Usually walk-in; arrive early to avoid queues" }
+    },
+    "studentDiscount": null,
+    "tags": ["authentic", "lunch"]
+  },
+  {
+    "id": "hummus-ben-sira",
+    "name": {
+      "he": "חומוס בן סירא – צהריים מהיר במרכז",
+      "ar": "حمص بن سيرا – غداء سريع في المركز",
+      "en": "Hummus Ben Sira – Central Jerusalem Hummus"
+    },
+    "description": {
+      "he": "חומוסייה אהובה על סטודנטים במרכז העיר עם מנות חומוס טריות, פלאפל, טחינה ופיתות חמות במחיר נוח.",
+      "ar": "مطعم حمص محبوب لدى الطلاب في وسط المدينة يقدم أطباق حمص طازجة وفلافل وخبزاً ساخناً.",
+      "en": "Student-favorite downtown hummus spot serving fresh warm hummus plates, falafel, and fluffy pita."
+    },
+    "category": "food",
+    "neighborhood": { "he": "מרכז העיר", "ar": "وسط المدينة", "en": "City Center" },
+    "address": { "he": "בן סירא 3, ירושלים", "ar": "شارع بن سيرا 3، القدس", "en": "3 Ben Sira St, Jerusalem" },
+    "lat": 31.7793,
+    "lng": 35.2212,
+    "estimatedPrice": 42,
+    "priceVerifiedNote": {
+      "he": "מחיר משוער למנת חומוס ושתייה",
+      "ar": "سعر تقديري لطبق حمص ومشروب",
+      "en": "Estimated for a hummus plate & drink"
+    },
+    "durationMinutes": 40,
+    "suitableFor": ["alone", "couple", "friends", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "10:00", "close": "22:00" },
+        "1": { "open": "10:00", "close": "22:00" },
+        "2": { "open": "10:00", "close": "22:00" },
+        "3": { "open": "10:00", "close": "22:00" },
+        "4": { "open": "10:00", "close": "22:30" },
+        "5": { "open": "10:00", "close": "14:30" },
+        "6": null
+      },
+      "note": {
+        "he": "שעות משוערות; יש לוודא לפני הגעה בערב או בשישי.",
+        "ar": "ساعات تقريبية؛ يُرجى التحقق قبل الزيارة مساءً أو يوم الجمعة.",
+        "en": "Approximate hours; verify before visiting late evening or Friday."
+      }
+    },
+    "setting": "both",
+    "image": "/images/jerusalem_food.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7793,35.2212",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה", "ar": "لا حاجة للحجز", "en": "No reservation needed" }
+    },
+    "studentDiscount": null,
+    "tags": ["quick-bite", "budget", "vegan-friendly"]
+  },
+  {
+    "id": "abu-shukri-old-city",
+    "name": {
+      "he": "חומוס אבו שוקרי – העיר העתיקה",
+      "ar": "حمص أبو شكري – البلدة القديمة",
+      "en": "Abu Shukri Hummus – Old City Classic"
+    },
+    "description": {
+      "he": "חומוסייה מפורסמת בסמטאות הרובע המוסלמי בעיר העתיקה עם חומוס משוואשה, פול ופלאפל טרי.",
+      "ar": "مطعم حمص شهير في أزقة البلدة القديمة يقدم الحمص والمسَبّحة والفول والفلافل الطازج.",
+      "en": "Renowned Old City eatery in the alleys of the Muslim Quarter known for creamy hummus, msabaha, and crispy falafel."
+    },
+    "category": "food",
+    "neighborhood": { "he": "העיר העתיקה", "ar": "البلدة القديمة", "en": "Old City" },
+    "address": { "he": "אל-וואד 63, העיר העתיקה, ירושלים", "ar": "شارع الواد 63، البلدة القديمة، القدس", "en": "63 Al-Wad Rd, Old City, Jerusalem" },
+    "lat": 31.7792,
+    "lng": 35.2325,
+    "estimatedPrice": 38,
+    "priceVerifiedNote": {
+      "he": "מחיר משוער למנה ומשקה",
+      "ar": "سعر تقديري لوجبة ومشروب",
+      "en": "Estimated for a plate & drink"
+    },
+    "durationMinutes": 45,
+    "suitableFor": ["alone", "couple", "friends", "family", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "08:00", "close": "17:00" },
+        "1": { "open": "08:00", "close": "17:00" },
+        "2": { "open": "08:00", "close": "17:00" },
+        "3": { "open": "08:00", "close": "17:00" },
+        "4": { "open": "08:00", "close": "17:00" },
+        "5": { "open": "08:00", "close": "16:30" },
+        "6": { "open": "08:00", "close": "17:00" }
+      },
+      "note": {
+        "he": "שעות פעילות משוערות, כולל שבת; מומלץ להגיע לפני אחה\"צ.",
+        "ar": "ساعات عمل تقريبية تشمل يوم السبت؛ يُنصح بالزيارة قبل العصر.",
+        "en": "Approximate hours including Saturday; best visited before late afternoon."
+      }
+    },
+    "setting": "indoor",
+    "image": "/images/jerusalem_food.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7792,35.2325",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה", "ar": "لا حاجة للحجز", "en": "No reservation required" }
+    },
+    "studentDiscount": null,
+    "tags": ["shabbat-open", "authentic", "budget"]
+  },
+  {
+    "id": "first-station-dining",
+    "name": {
+      "he": "מתחם התחנה הראשונה – אוכל ואווירה",
+      "ar": "المحطة الأولى – مطاعم وأجواء",
+      "en": "The First Station – Food & Open Plaza"
+    },
+    "description": {
+      "he": "תחנת הרכבת ההיסטורית שהפכה למתחם בילוי פתוח עם דוכני אוכל, מסעדות, אירועי תרבות ומרחב נעים למפגש חברים.",
+      "ar": "محطة القطار التاريخية التي تحولت إلى ساحة نابضة بالمطاعم والمقاهي والفعاليات الثقافية.",
+      "en": "Restored Ottoman train station turned lively open-air culinary and cultural hub with diverse dining options."
+    },
+    "category": "food",
+    "neighborhood": { "he": "בקעה / המושבה הגרמנית", "ar": "البقعة / المستعمرة الألمانية", "en": "Baka / German Colony" },
+    "address": { "he": "דוד רמז 4, ירושלים", "ar": "دافيد ريمز 4، القدس", "en": "4 David Remez St, Jerusalem" },
+    "lat": 31.7675,
+    "lng": 35.2244,
+    "estimatedPrice": 55,
+    "priceVerifiedNote": {
+      "he": "הערכה לארוחה קלה (הכניסה למתחם חופשית)",
+      "ar": "تقدير لوجبة خفيفة (الدخول للساحة مجاني)",
+      "en": "Estimated for a casual meal (plaza entry is free)"
+    },
+    "durationMinutes": 75,
+    "suitableFor": ["couple", "friends", "family", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "09:00", "close": "23:00" },
+        "1": { "open": "09:00", "close": "23:00" },
+        "2": { "open": "09:00", "close": "23:00" },
+        "3": { "open": "09:00", "close": "23:00" },
+        "4": { "open": "09:00", "close": "23:30" },
+        "5": { "open": "09:00", "close": "23:00" },
+        "6": { "open": "10:00", "close": "23:00" }
+      },
+      "note": {
+        "he": "המתחם פתוח כל השבוע; שעות המסעדות משתנות בין כשרות ללא-כשרות.",
+        "ar": "الساحة مفتوحة طوال الأسبوع؛ ساعات المطاعم تختلف حسب المكان.",
+        "en": "Plaza open daily; individual restaurant hours vary on Friday/Saturday."
+      }
+    },
+    "setting": "both",
+    "image": "/images/first_station.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7675,35.2244",
+    "reservation": {
+      "required": "recommended",
+      "note": { "he": "מומלץ להזמין מקום למסעדות ישיבה בערבי סופ\"ש", "ar": "يُنصح بالحجز للمطاعم في أمسيات نهاية الأسبوع", "en": "Recommended for sit-down restaurants on weekend evenings" }
+    },
+    "studentDiscount": null,
+    "tags": ["shabbat-open", "outdoor-seating", "social"]
+  },
+  {
+    "id": "roasters-shuk",
+    "name": {
+      "he": "קפה רוסטרס – קלייה מקומית בשוק",
+      "ar": "مقهى روسترز – تحميص محلي في السوق",
+      "en": "Roasters Coffee – Mahane Yehuda Specialty"
+    },
+    "description": {
+      "he": "בית קלייה וקפה ספשלטי בלב שוק מחנה יהודה עם אספרסו איכותי, קולד ברו ומאפים טריים.",
+      "ar": "محمصة ومقهى قهوة مختصة في قلب سوق محني يهودا مع إسبريسو طازج وكولد برو ومخبوزات.",
+      "en": "Specialty coffee roastery right inside Mahane Yehuda serving freshly roasted espresso, cold brew, and pastries."
+    },
+    "category": "coffee",
+    "neighborhood": { "he": "מחנה יהודה", "ar": "محني يهودا", "en": "Mahane Yehuda" },
+    "address": { "he": "האפרסמון 20, שוק מחנה יהודה, ירושלים", "ar": "الأفرسمون 20، سوق محني يهودا، القدس", "en": "20 HaAfarsimon St, Mahane Yehuda, Jerusalem" },
+    "lat": 31.7852,
+    "lng": 35.2116,
+    "estimatedPrice": 22,
+    "priceVerifiedNote": {
+      "he": "מחיר משוער לכוס קפה איכותי / קפה קר",
+      "ar": "سعر تقديري لكوب قهوة مختصة",
+      "en": "Estimated for a specialty coffee or iced latte"
+    },
+    "durationMinutes": 35,
+    "suitableFor": ["alone", "couple", "friends", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "07:30", "close": "19:00" },
+        "1": { "open": "07:30", "close": "19:00" },
+        "2": { "open": "07:30", "close": "19:00" },
+        "3": { "open": "07:30", "close": "19:00" },
+        "4": { "open": "07:30", "close": "19:30" },
+        "5": { "open": "07:30", "close": "14:30" },
+        "6": null
+      },
+      "note": {
+        "he": "שעות משוערות (סגור בשבת).",
+        "ar": "ساعات تقريبية (مغلق يوم السبت).",
+        "en": "Approximate hours (closed Saturday)."
+      }
+    },
+    "setting": "both",
+    "image": "/images/cafe_jerusalem.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7852,35.2116",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה", "ar": "لا حاجة للحجز", "en": "No reservation needed" }
+    },
+    "studentDiscount": null,
+    "tags": ["specialty-coffee", "quick-break"]
+  },
+  {
+    "id": "cafe-nocturno",
+    "name": {
+      "he": "קפה נוקטורנו – קפה, תרבות ועיצוב",
+      "ar": "مقهى نوكتورنو – قهوة وثقافة وتصميم",
+      "en": "Nocturno Cafe – Coffee, Design & Live Culture"
+    },
+    "description": {
+      "he": "בית קפה ירושלמי אייקוני ברחוב בצלאל, אהוב על סטודנטים מבצלאל והאוניברסיטה – עם אוכל צמחוני, עיצוב מקומי וערבי תרבות.",
+      "ar": "مقهى مقدسي معروف في شارع بتسلئيل يجمع بين القهوة والمأكولات النباتية والتصميم المحلي والأمسيات الثقافية.",
+      "en": "Beloved Bezalel Street cafe and cultural space popular with students, offering coffee, vegetarian dishes, and local design."
+    },
+    "category": "coffee",
+    "neighborhood": { "he": "מרכז העיר / נחלאות", "ar": "وسط المدينة / نحلاؤوت", "en": "City Center / Nachlaot" },
+    "address": { "he": "בצלאל 7, ירושלים", "ar": "شارع بتسلئيل 7، القدس", "en": "7 Bezalel St, Jerusalem" },
+    "lat": 31.7809,
+    "lng": 35.2146,
+    "estimatedPrice": 45,
+    "priceVerifiedNote": {
+      "he": "מחיר משוער לקפה ומאפה או ארוחה קלה",
+      "ar": "سعر تقديري لقهوة ومخبوز أو وجبة خفيفة",
+      "en": "Estimated for coffee & pastry or light plate"
+    },
+    "durationMinutes": 60,
+    "suitableFor": ["alone", "couple", "friends", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "08:00", "close": "22:30" },
+        "1": { "open": "08:00", "close": "22:30" },
+        "2": { "open": "08:00", "close": "22:30" },
+        "3": { "open": "08:00", "close": "22:30" },
+        "4": { "open": "08:00", "close": "23:00" },
+        "5": { "open": "08:00", "close": "14:30" },
+        "6": null
+      },
+      "note": {
+        "he": "שעות פעילות משוערות (כשר, סגור בשבת).",
+        "ar": "ساعات عمل تقريبية (مغلق يوم السبت).",
+        "en": "Approximate hours (kosher, closed Saturday)."
+      }
+    },
+    "setting": "both",
+    "image": "/images/cafe_jerusalem.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7809,35.2146",
+    "reservation": {
+      "required": "recommended",
+      "note": { "he": "מומלץ להזמין בערבי הופעות", "ar": "يُنصح بالحجز خلال أمسيات العروض", "en": "Recommended during live event evenings" }
+    },
+    "studentDiscount": null,
+    "tags": ["student-hub", "vegetarian", "wifi"]
+  },
+  {
+    "id": "cafe-kadosh",
+    "name": {
+      "he": "קפה קדוש – קונדיטוריה ובית קפה ותיק",
+      "ar": "مقهى وحلويات كادوش العريق",
+      "en": "Cafe Kadosh – Historic Patisserie & Coffee"
+    },
+    "description": {
+      "he": "מוסד ירושלמי מאז 1967 ברחוב שלומציון המלכה עם מאפים צרפתיים בעבודת יד, קפה מעולה ואווירה אירופאית-ירושלמית.",
+      "ar": "مقهى وحلويات مقدسي تاريخي منذ 1967 يشتهر بالمعجنات الفرنسية المصنوعة يدوياً والقهوة الممتازة.",
+      "en": "Jerusalem landmark patisserie since 1967 on Shlomzion HaMalka St, renowned for artisanal French pastries and espresso."
+    },
+    "category": "coffee",
+    "neighborhood": { "he": "מרכז העיר", "ar": "وسط المدينة", "en": "City Center" },
+    "address": { "he": "שלומציון המלכה 6, ירושלים", "ar": "شلومتسيون همالكا 6، القدس", "en": "6 Shlomzion HaMalka St, Jerusalem" },
+    "lat": 31.7785,
+    "lng": 35.2225,
+    "estimatedPrice": 52,
+    "priceVerifiedNote": {
+      "he": "מחיר משוער לקפה וקינוח/מאפה",
+      "ar": "سعر تقديري لقهوة وحلوى/معجنات",
+      "en": "Estimated for coffee & artisanal pastry"
+    },
+    "durationMinutes": 55,
+    "suitableFor": ["couple", "friends", "family"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "07:30", "close": "21:30" },
+        "1": { "open": "07:30", "close": "21:30" },
+        "2": { "open": "07:30", "close": "21:30" },
+        "3": { "open": "07:30", "close": "21:30" },
+        "4": { "open": "07:30", "close": "22:00" },
+        "5": { "open": "07:30", "close": "14:00" },
+        "6": null
+      },
+      "note": {
+        "he": "שעות משוערות; לעיתים יש תור בבוקר ובשישי (סגור בשבת).",
+        "ar": "ساعات تقريبية؛ قد يكون هناك انتظار صباحاً ويوم الجمعة.",
+        "en": "Approximate hours; morning and Friday queues are common (closed Saturday)."
+      }
+    },
+    "setting": "both",
+    "image": "/images/cafe_jerusalem.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7785,35.2225",
+    "reservation": {
+      "required": "recommended",
+      "note": { "he": "מומלץ לבדוק זמינות לשולחן בישיבה", "ar": "يُنصح بالحجز للجلوس", "en": "Recommended for sit-down tables" }
+    },
+    "studentDiscount": null,
+    "tags": ["patisserie", "historic", "date-friendly"]
+  },
+  {
+    "id": "tmol-shilshom",
+    "name": {
+      "he": "תמול שלשום – בית קפה ספרותי בנחלת שבעה",
+      "ar": "تمول شلشوم – مقهى الكتب في نحلات شيفعاه",
+      "en": "Tmol Shilshom – Literary Cafe & Bookstore"
+    },
+    "description": {
+      "he": "בית קפה-ספרייה קסום במבנה אבן היסטורי בנחלת שבעה עם מדפי ספרים, שקשוקה, קפה חם ואווירה שקטה ומעוררת השראה.",
+      "ar": "مقهى ومكتبة ساحرة داخل مبنى حجري تاريخي في نحلات شيفعاه بأجواء هادئة وملهمة.",
+      "en": "Charming bookstore cafe tucked in a historic stone building in Nahalat Shiva with bookshelves, coffee, and literary atmosphere."
+    },
+    "category": "coffee",
+    "neighborhood": { "he": "נחלת שבעה", "ar": "نحلات شيفعاه", "en": "Nahalat Shiva" },
+    "address": { "he": "יואל משה סלומון 5, ירושלים", "ar": "يوئيل موشيه سولومون 5، القدس", "en": "5 Yoel Moshe Salomon St, Jerusalem" },
+    "lat": 31.7803,
+    "lng": 35.2206,
+    "estimatedPrice": 50,
+    "priceVerifiedNote": {
+      "he": "מחיר משוער לקפה וארוחה קלה",
+      "ar": "سعر تقديري لقهوة ووجبة خفيفة",
+      "en": "Estimated for coffee & light dish"
+    },
+    "durationMinutes": 70,
+    "suitableFor": ["alone", "couple", "friends"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "08:30", "close": "22:30" },
+        "1": { "open": "08:30", "close": "22:30" },
+        "2": { "open": "08:30", "close": "22:30" },
+        "3": { "open": "08:30", "close": "22:30" },
+        "4": { "open": "08:30", "close": "23:00" },
+        "5": { "open": "08:30", "close": "14:00" },
+        "6": null
+      },
+      "note": {
+        "he": "שעות משוערות (כשר, סגור בשבת).",
+        "ar": "ساعات تقريبية (مغلق يوم السبت).",
+        "en": "Approximate hours (kosher, closed Saturday)."
+      }
+    },
+    "setting": "indoor",
+    "image": "/images/cafe_jerusalem.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7803,35.2206",
+    "reservation": {
+      "required": "recommended",
+      "note": { "he": "מומלץ להזמין שולחן בערבים", "ar": "يُنصح بحجز طاولة في المساء", "en": "Table reservation recommended in the evenings" }
+    },
+    "studentDiscount": null,
+    "tags": ["books", "cozy", "quiet"]
+  },
+  {
+    "id": "cafe-beit-hakerem",
+    "name": {
+      "he": "קפה גן סיפור / בית הקפה בגן סאקר",
+      "ar": "مقهى غان سيبور في حديقة ساكر",
+      "en": "Gan Sipur Cafe – Sacher Park Courtyard"
+    },
+    "description": {
+      "he": "בית קפה מוקף ירוק בלב גן סאקר, מושלם להפסקת קפה בין שיעורים מגבעת רם או מפגש רגוע בשמש הירושלמית.",
+      "ar": "مقهى محاط بالخضرة في قلب حديقة ساكر، مثالي لاستراحة قهوة هادئة قرب غفعات رام.",
+      "en": "Sunlit parkside cafe set right in Sacher Park, ideal for a coffee break near Givat Ram or a relaxed meetup."
+    },
+    "category": "coffee",
+    "neighborhood": { "he": "גן סאקר / נחלאות", "ar": "حديقة ساكر / نحلاؤوت", "en": "Sacher Park / Nachlaot" },
+    "address": { "he": "גן סאקר, שדרות בן צבי, ירושלים", "ar": "حديقة ساكر، شارع بن تسفي، القدس", "en": "Sacher Park, Ben Zvi Blvd, Jerusalem" },
+    "lat": 31.7798,
+    "lng": 35.2072,
+    "estimatedPrice": 38,
+    "priceVerifiedNote": {
+      "he": "מחיר משוער לקפה ומאפה",
+      "ar": "سعر تقديري لقهوة ومعجنات",
+      "en": "Estimated for coffee & pastry"
+    },
+    "durationMinutes": 55,
+    "suitableFor": ["alone", "couple", "friends", "family", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "08:00", "close": "22:00" },
+        "1": { "open": "08:00", "close": "22:00" },
+        "2": { "open": "08:00", "close": "22:00" },
+        "3": { "open": "08:00", "close": "22:00" },
+        "4": { "open": "08:00", "close": "22:30" },
+        "5": { "open": "08:00", "close": "14:30" },
+        "6": null
+      },
+      "note": {
+        "he": "שעות פעילות משוערות; בדקו שעות חורף/קיץ לפני הגעה.",
+        "ar": "ساعات عمل تقريبية؛ يُرجى التحقق من الساعات الموسمية.",
+        "en": "Approximate hours; seasonal hours may vary."
+      }
+    },
+    "setting": "both",
+    "image": "/images/cafe_jerusalem.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7798,35.2072",
+    "reservation": {
+      "required": "recommended",
+      "note": { "he": "מומלץ להזמין בבוקר שישי", "ar": "يُنصح بالحجز صباح الجمعة", "en": "Recommended on Friday mornings" }
+    },
+    "studentDiscount": null,
+    "tags": ["park-view", "outdoor-seating", "campus-nearby"]
+  },
+  {
+    "id": "marzipan-bakery",
+    "name": {
+      "he": "מאפיית מרציפן – רוגלך חמים מהתנור",
+      "ar": "مخبز مرتسيبان – روغلاخ ساخنة طازجة",
+      "en": "Marzipan Bakery – Warm Chocolate Rugelach"
+    },
+    "description": {
+      "he": "הרוגלך השוקולדיים המפורסמים של ירושלים – חמים, נימוחים ויוצאים ברצף מהתנור ברחוב אגריפס.",
+      "ar": "معجنات الروغلاخ بالشوكولاتة الأشهر في القدس، ساخنة وطازجة مباشرة من الفرن في شارع أغريباس.",
+      "en": "Jerusalem's famous gooey chocolate rugelach pulled warm from the oven all day on Agrippas Street."
+    },
+    "category": "desserts",
+    "neighborhood": { "he": "מחנה יהודה", "ar": "محني يهودا", "en": "Mahane Yehuda" },
+    "address": { "he": "אגריפס 44, ירושלים", "ar": "أغريباس 44، القدس", "en": "44 Agrippas St, Jerusalem" },
+    "lat": 31.7842,
+    "lng": 35.2134,
+    "estimatedPrice": 20,
+    "priceVerifiedNote": {
+      "he": "מחיר משוער לקופסה קטנה / מספר יחידות לפי משקל",
+      "ar": "سعر تقديري لعبوة صغيرة حسب الوزن",
+      "en": "Estimated for a small box sold by weight"
+    },
+    "durationMinutes": 20,
+    "suitableFor": ["alone", "couple", "friends", "family", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "06:30", "close": "20:00" },
+        "1": { "open": "06:30", "close": "20:00" },
+        "2": { "open": "06:30", "close": "20:00" },
+        "3": { "open": "06:30", "close": "20:30" },
+        "4": { "open": "06:30", "close": "22:00" },
+        "5": { "open": "06:30", "close": "14:30" },
+        "6": null
+      },
+      "note": {
+        "he": "שעות משוערות (סגור בשבת).",
+        "ar": "ساعات تقريبية (مغلق السبت).",
+        "en": "Approximate hours (closed Saturday)."
+      }
+    },
+    "setting": "indoor",
+    "image": "/images/desserts_bakery.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7842,35.2134",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "טייק-אוויי ללא הזמנה", "ar": "طلبات خارجية بدون حجز", "en": "Takeaway, no reservation needed" }
+    },
+    "studentDiscount": null,
+    "tags": ["budget", "quick-treat", "iconic"]
+  },
+  {
+    "id": "jaffar-sweets-knafeh",
+    "name": {
+      "he": "ממתקי ג'עפר – כנאפה ירושלמית חמה",
+      "ar": "حلويات جعفر – كنافة مقدسية ساخنة",
+      "en": "Jaffar Sweets – Old City Knafeh & Baklava"
+    },
+    "description": {
+      "he": "כנאפה חמה עם גבינה נמתחת ופיסטוקים ובקלאווה מסורתית בבית המתוקים ההיסטורי שבעיר העתיקה.",
+      "ar": "كنافة ساخنة بالجبنة والفستق وبقلاوة تقليدية في أشهر محل حلويات تاريخي في البلدة القديمة.",
+      "en": "Warm cheesy pistachio knafeh and traditional baklava at the legendary Old City sweet shop."
+    },
+    "category": "desserts",
+    "neighborhood": { "he": "העיר העתיקה", "ar": "البلدة القديمة", "en": "Old City" },
+    "address": { "he": "בית הבד 131, העיר העתיקה, ירושלים", "ar": "شارع خان الزيت 131، البلدة القديمة، القدس", "en": "131 Beit HaBad / Khan al-Zeit, Old City, Jerusalem" },
+    "lat": 31.7796,
+    "lng": 35.2309,
+    "estimatedPrice": 25,
+    "priceVerifiedNote": {
+      "he": "מחיר משוער למנת כנאפה חמה ושתייה",
+      "ar": "سعر تقديري لوجبة كنافة ومشروب",
+      "en": "Estimated for a serving of knafeh & drink"
+    },
+    "durationMinutes": 30,
+    "suitableFor": ["alone", "couple", "friends", "family", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "08:00", "close": "19:30" },
+        "1": { "open": "08:00", "close": "19:30" },
+        "2": { "open": "08:00", "close": "19:30" },
+        "3": { "open": "08:00", "close": "19:30" },
+        "4": { "open": "08:00", "close": "19:30" },
+        "5": { "open": "08:00", "close": "19:00" },
+        "6": { "open": "08:00", "close": "19:30" }
+      },
+      "note": {
+        "he": "שעות פעילות משוערות, כולל סופי שבוע.",
+        "ar": "ساعات عمل تقريبية تشمل عطلة نهاية الأسبوع.",
+        "en": "Approximate daily hours including weekends."
+      }
+    },
+    "setting": "indoor",
+    "image": "/images/desserts_bakery.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7796,35.2309",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה", "ar": "لا حاجة للحجز", "en": "No reservation needed" }
+    },
+    "studentDiscount": null,
+    "tags": ["shabbat-open", "authentic", "budget"]
+  },
+  {
+    "id": "mousseline-gelato",
+    "name": {
+      "he": "גלידריית מוסלין – טעמים ירושלמיים מפתיעים",
+      "ar": "آيس كريم موسلين – نكهات مقدسية مبتكرة",
+      "en": "Mousseline Artisanal Gelato"
+    },
+    "description": {
+      "he": "גלידת בוטיק בעבודת יד ליד השוק עם טעמים מקוריים כמו טחינה-תמרים, פיסטוק, בזיליקום וזעפרן.",
+      "ar": "آيس كريم حرفي قرب السوق بنكهات فريدة مثل الطحينة والتمر والفستق والريحان والزعفران.",
+      "en": "Small-batch artisanal gelato near the Shuk featuring creative Jerusalem flavors like tahini-date, pistachio, saffron, and basil."
+    },
+    "category": "desserts",
+    "neighborhood": { "he": "מחנה יהודה", "ar": "محني يهودا", "en": "Mahane Yehuda" },
+    "address": { "he": "האשכול 6, ירושלים", "ar": "هاشكول 6، القدس", "en": "6 HaEshkol St, Jerusalem" },
+    "lat": 31.7845,
+    "lng": 35.2129,
+    "estimatedPrice": 24,
+    "priceVerifiedNote": {
+      "he": "מחיר משוער לכוס קטנה / בינונית",
+      "ar": "سعر تقديري لكوب صغير أو متوسط",
+      "en": "Estimated for a small or medium scoop"
+    },
+    "durationMinutes": 25,
+    "suitableFor": ["alone", "couple", "friends", "family", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "11:00", "close": "22:30" },
+        "1": { "open": "11:00", "close": "22:30" },
+        "2": { "open": "11:00", "close": "22:30" },
+        "3": { "open": "11:00", "close": "22:30" },
+        "4": { "open": "11:00", "close": "23:30" },
+        "5": { "open": "10:30", "close": "15:00" },
+        "6": null
+      },
+      "note": {
+        "he": "שעות משוערות; בחורף ייתכנו שעות מקוצרות (סגור בשבת).",
+        "ar": "ساعات تقريبية؛ قد تتقلص شتاءً (مغلق السبت).",
+        "en": "Approximate hours; winter hours may be shorter (closed Saturday)."
+      }
+    },
+    "setting": "both",
+    "image": "/images/desserts_bakery.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7845,35.2129",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "ללא הזמנה", "ar": "بدون حجز", "en": "Walk-in only" }
+    },
+    "studentDiscount": null,
+    "tags": ["gelato", "quick-treat", "date-friendly"]
+  },
+  {
+    "id": "sweet-ein-kerem",
+    "name": {
+      "he": "סוויט עין כרם – גלידה ושוקולד בכפר",
+      "ar": "سويت عين كارم – مثلجات وشوكولاتة في القرية",
+      "en": "Sweet Ein Kerem – Village Gelato & Chocolate"
+    },
+    "description": {
+      "he": "עצירה מתוקה בבית אבן ירוק במרכז כפר עין כרם – מושלם אחרי טיול בסמטאות או הפסקה מקמפוס הדסה עין כרם.",
+      "ar": "محطة حلوة في قلب قرية عين كارم مع مثلجات محلية وشوكولاتة يدوية بعد جولة في الأزقة.",
+      "en": "Sweet village stop in Ein Kerem serving handmade gelato and chocolates, ideal after a hillside stroll or break from Hadassah campus."
+    },
+    "category": "desserts",
+    "neighborhood": { "he": "עין כרם", "ar": "عين كارم", "en": "Ein Kerem" },
+    "address": { "he": "עין כרם 22, ירושלים", "ar": "شارع عين كارم 22، القدس", "en": "22 Ein Kerem St, Jerusalem" },
+    "lat": 31.7667,
+    "lng": 35.1614,
+    "estimatedPrice": 26,
+    "priceVerifiedNote": {
+      "he": "מחיר משוער למנת גלידה / שוקו חם",
+      "ar": "سعر تقديري لآيس كريم أو شوكولاتة ساخنة",
+      "en": "Estimated for gelato or hot chocolate"
+    },
+    "durationMinutes": 35,
+    "suitableFor": ["couple", "friends", "family"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "10:00", "close": "20:00" },
+        "1": { "open": "10:00", "close": "20:00" },
+        "2": { "open": "10:00", "close": "20:00" },
+        "3": { "open": "10:00", "close": "20:00" },
+        "4": { "open": "10:00", "close": "21:00" },
+        "5": { "open": "10:00", "close": "21:00" },
+        "6": { "open": "10:00", "close": "21:00" }
+      },
+      "note": {
+        "he": "שעות פעילות משוערות; יש לבדוק זמינות בעונת החורף.",
+        "ar": "ساعات تقريبية؛ يُنصح بالتحقق في موسم الشتاء.",
+        "en": "Approximate hours; check seasonal winter closing times."
+      }
+    },
+    "setting": "both",
+    "image": "/images/desserts_bakery.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7667,35.1614",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה", "ar": "لا حاجة للحجز", "en": "No reservation needed" }
+    },
+    "studentDiscount": null,
+    "tags": ["shabbat-open", "scenic", "ein-kerem"]
+  },
+  {
+    "id": "train-track-park",
+    "name": {
+      "he": "פארק המסילה – ריצה, רכיבה והליכה",
+      "ar": "منتزه سكة الحديد – جري ومشي ودراجات",
+      "en": "Jerusalem Train Track Park (HaMesila)"
+    },
+    "description": {
+      "he": "שביל ירוק ומישורי לאורך תוואי הרכבת ההיסטורי ממתחם התחנה ועד מלחה – אידיאלי לריצה, אופניים והליכה בין המושבה הגרמנית לבקעה.",
+      "ar": "مسار أخضر ومستوٍ على امتداد سكة الحديد التاريخية، مثالي للجري وركوب الدراجات والمشي عبر المستعمرة الألمانية والبقعة.",
+      "en": "Lush, flat greenway built along the historic rail corridor from the First Station through German Colony and Baka—ideal for running, cycling, or walking."
+    },
+    "category": "sports",
+    "neighborhood": { "he": "המושבה הגרמנית / בקעה", "ar": "المستعمرة الألمانية / البقعة", "en": "German Colony / Baka" },
+    "address": { "he": "פארק המסילה, דרך בית לחם / עמק רפאים, ירושלים", "ar": "منتزه المسيلة، طريق بيت لحم، القدس", "en": "HaMesila Park, Emek Refaim / Baka, Jerusalem" },
+    "lat": 31.7604,
+    "lng": 35.2178,
+    "estimatedPrice": 0,
+    "priceVerifiedNote": {
+      "he": "כניסה חופשית לחלוטין",
+      "ar": "دخول مجاني بالكامل",
+      "en": "Completely free public park"
+    },
+    "durationMinutes": 45,
+    "suitableFor": ["alone", "couple", "friends", "family", "student_group"],
+    "openingHours": {
+      "is24Hours": true,
+      "verified": true,
+      "note": {
+        "he": "מרחב ציבורי פתוח 24/7 עם תאורת ערב.",
+        "ar": "مساحة عامة مفتوحة 24/7 مع إضاءة مسائية.",
+        "en": "Open public linear park 24/7 with evening lighting."
+      }
+    },
+    "setting": "outdoor",
+    "image": "/images/sports_sacher.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7604,35.2178",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה", "ar": "لا حاجة للحجز", "en": "No reservation needed" }
+    },
+    "studentDiscount": null,
+    "tags": ["free", "running", "cycling", "shabbat-open"]
+  },
+  {
+    "id": "sacher-park-sports",
+    "name": {
+      "he": "גן סאקר – אימון חוץ, מגרשים ומדשאות",
+      "ar": "حديقة ساكر – تمارين وملاعب ومساحات خضراء",
+      "en": "Sacher Park – Outdoor Workout & Sports Courts"
+    },
+    "description": {
+      "he": "הפארק המרכזי הגדול בירושלים עם מתקני כושר פתוחים, מסלולי ריצה, מגרשי כדורסל וכדורגל ומרחב עצום לפריזבי או פיקניק.",
+      "ar": "أكبر حديقة مركزية في القدس مع أجهزة لياقة بدنية وملاعب كرة سلة ومسارات جري ومروج واسعة.",
+      "en": "Jerusalem's largest central park featuring outdoor calisthenics bars, running paths, basketball courts, and wide lawns for frisbee or soccer."
+    },
+    "category": "sports",
+    "neighborhood": { "he": "נחלאות / קריית הממשלה", "ar": "نحلاؤوت / وسط غرب", "en": "Nachlaot / Government Quarter" },
+    "address": { "he": "שדרות בן צבי, גן סאקר, ירושלים", "ar": "شارع بن تسفي، حديقة ساكر، القدس", "en": "Ben Zvi Blvd, Sacher Park, Jerusalem" },
+    "lat": 31.7807,
+    "lng": 35.2063,
+    "estimatedPrice": 0,
+    "priceVerifiedNote": {
+      "he": "שימוש חופשי במדשאות ובמתקני הספורט",
+      "ar": "استخدام مجاني للملاعب والأجهزة",
+      "en": "Free public park and outdoor courts"
+    },
+    "durationMinutes": 50,
+    "suitableFor": ["alone", "friends", "family", "student_group"],
+    "openingHours": {
+      "is24Hours": true,
+      "verified": true,
+      "note": {
+        "he": "פארק ציבורי פתוח 24/7.",
+        "ar": "حديقة عامة مفتوحة 24/7.",
+        "en": "Public park open 24/7."
+      }
+    },
+    "setting": "outdoor",
+    "image": "/images/sports_sacher.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7807,35.2063",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה", "ar": "لا حاجة للحجز", "en": "No reservation needed" }
+    },
+    "studentDiscount": null,
+    "tags": ["free", "basketball", "workout", "shabbat-open"]
+  },
+  {
+    "id": "ymca-jerusalem-sports",
+    "name": {
+      "he": "מרכז הספורט ימק\"א ירושלים – שחייה וכושר",
+      "ar": "مركز سباحة ولياقة جمعية الشبان المسيحية (YMCA)",
+      "en": "Jerusalem International YMCA Sports Center"
+    },
+    "description": {
+      "he": "בריכת שחייה מקורה היסטורית, חדר כושר ומגרשי סקווש במבנה אדריכלי מרשים ברחוב המלך דוד.",
+      "ar": "مسبح داخلي تاريخي ونادٍ رياضي وملاعب سكواش في مبنى معماري مميز بشارع الملك داود.",
+      "en": "Historic indoor swimming pool, fitness center, and squash courts inside Jerusalem's iconic King David Street landmark."
+    },
+    "category": "sports",
+    "neighborhood": { "he": "מרכז העיר / המלך דוד", "ar": "شارع الملك داود", "en": "King David St" },
+    "address": { "he": "המלך דוד 26, ירושלים", "ar": "شارع الملك داود 26، القدس", "en": "26 King David St, Jerusalem" },
+    "lat": 31.7745,
+    "lng": 35.2215,
+    "estimatedPrice": 75,
+    "priceVerifiedNote": {
+      "he": "הערכה לכניסה חד-פעמית (יש לבדוק תעריף עדכני בכניסה)",
+      "ar": "تقدير لتذكرة دخول يومية (تحقق من السعر الحالي عند الاستقبال)",
+      "en": "Estimated day-pass fee; check current rates at reception"
+    },
+    "durationMinutes": 75,
+    "suitableFor": ["alone", "couple", "friends"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "06:00", "close": "22:00" },
+        "1": { "open": "06:00", "close": "22:00" },
+        "2": { "open": "06:00", "close": "22:00" },
+        "3": { "open": "06:00", "close": "22:00" },
+        "4": { "open": "06:00", "close": "22:00" },
+        "5": { "open": "06:00", "close": "19:00" },
+        "6": { "open": "07:00", "close": "19:00" }
+      },
+      "note": {
+        "he": "שעות פעילות משוערות; שעות שחייה נפרדות/מעורבות משתנות לפי לוח שבועי.",
+        "ar": "ساعات تقريبية؛ أوقات السباحة تختلف حسب الجدول الأسبوعي.",
+        "en": "Approximate hours; check pool schedule before arriving."
+      }
+    },
+    "setting": "indoor",
+    "image": "/images/sports_sacher.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7745,35.2215",
+    "reservation": {
+      "required": "recommended",
+      "note": { "he": "מומלץ לברר טלפונית לגבי כניסת אורחים ומגרשי סקווש", "ar": "يُنصح بالتأكد من توفر الدخول اليومي وملاعب السكواش", "en": "Call ahead for guest passes or squash court bookings" }
+    },
+    "studentDiscount": {
+      "verified": true,
+      "text": {
+        "he": "קיימים מסלולי מנוי והנחות לסטודנטים בהצגת תעודה בתוקף (יש לבדוק תעריף עדכני).",
+        "ar": "تتوفر اشتراكات وخصومات للطلاب عند إبراز بطاقة الطالب السارية.",
+        "en": "Student membership tiers and reduced rates available with valid student ID (confirm current pricing)."
+      }
+    },
+    "tags": ["indoor-pool", "gym", "shabbat-open"]
+  },
+  {
+    "id": "cosell-sports-center",
+    "name": {
+      "he": "מרכז ספורט קוסל – גבעת רם",
+      "ar": "مركز كوسيل الرياضي – غفعات رام",
+      "en": "Cosell Sports Center – Givat Ram Campus"
+    },
+    "description": {
+      "he": "מתחם ספורט אוניברסיטאי מתקדם עם בריכה חצי-אולימפית, אצטדיון אתלטיקה, חדר כושר ומגרשי טניס.",
+      "ar": "مجمع رياضي جامعي متكامل يضم مسبحاً ومضمار جري ونادياً رياضياً وملاعب تنس.",
+      "en": "University sports complex at Givat Ram featuring an indoor pool, athletics track, gym, and tennis courts."
+    },
+    "category": "sports",
+    "neighborhood": { "he": "גבעת רם", "ar": "غفعات رام", "en": "Givat Ram" },
+    "address": { "he": "קמפוס אדמונד י. ספרא, גבעת רם, ירושלים", "ar": "حرم إدموند ج. صفرا، غفعات رام، القدس", "en": "Edmond J. Safra Campus, Givat Ram, Jerusalem" },
+    "lat": 31.7790,
+    "lng": 35.1972,
+    "estimatedPrice": 45,
+    "priceVerifiedNote": {
+      "he": "הערכה לכניסת אורח / סטודנט (למנויי האוניברסיטה תעריף מופחת משמעותית)",
+      "ar": "تقدير لدخول زائر/طالب (أسعار مخفضة لطلاب الجامعة)",
+      "en": "Estimated guest/student entry (significantly reduced for HUJI students)"
+    },
+    "durationMinutes": 75,
+    "suitableFor": ["alone", "friends", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "06:30", "close": "22:00" },
+        "1": { "open": "06:30", "close": "22:00" },
+        "2": { "open": "06:30", "close": "22:00" },
+        "3": { "open": "06:30", "close": "22:00" },
+        "4": { "open": "06:30", "close": "22:00" },
+        "5": { "open": "07:00", "close": "17:00" },
+        "6": { "open": "08:00", "close": "18:00" }
+      },
+      "note": {
+        "he": "שעות משוערות; יש לבדוק באתר המרכז שעות פתוחות לשחייה ולחדר כושר.",
+        "ar": "ساعات تقريبية؛ تحقق من جدول المسبح والنادي قبل الوصول.",
+        "en": "Approximate hours; verify pool & gym hours on Cosell's schedule."
+      }
+    },
+    "setting": "both",
+    "image": "/images/sports_sacher.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7790,35.1972",
+    "reservation": {
+      "required": "recommended",
+      "note": { "he": "מומלץ להירשם מראש למגרשי טניס או שיעורי סטודיו", "ar": "يُنصح بالحجز المسبق لملاعب التنس", "en": "Recommended to book tennis courts or classes in advance" }
+    },
+    "studentDiscount": {
+      "verified": true,
+      "text": {
+        "he": "הנחות סטודנטים רשמיות לסטודנטים של האוניברסיטה העברית ומוסדות אקדמיים.",
+        "ar": "خصومات رسمية لطلاب الجامعة العبرية والكليات الأكاديمية.",
+        "en": "Official discounted student rates for Hebrew University and academic students."
+      }
+    },
+    "tags": ["campus", "pool", "track", "student-friendly"]
+  },
+  {
+    "id": "bowling-talpiot",
+    "name": {
+      "he": "באולינג ירושלים – תלפיות",
+      "ar": "بولينغ القدس – تلبيوت",
+      "en": "Jerusalem Bowling – Talpiot"
+    },
+    "description": {
+      "he": "מסלולי באולינג, מכונות משחק וכיף קבוצתי מקורה באזור תלפיות – בחירה מעולה לערב גשום או יציאה עם חברים.",
+      "ar": "مسارات بولينغ وألعاب جماعية داخلية في منطقة تلبيوت، خيار رائع للأصدقاء أو للأيام الماطرة.",
+      "en": "Indoor bowling lanes and arcade games in Talpiot—a classic, energetic hangout for friend groups or rainy evenings."
+    },
+    "category": "games",
+    "neighborhood": { "he": "תלפיות", "ar": "تلبيوت", "en": "Talpiot" },
+    "address": { "he": "האומן 17, תלפיות, ירושלים", "ar": "هاأومان 17، تلبيوت، القدس", "en": "17 HaUman St, Talpiot, Jerusalem" },
+    "lat": 31.7524,
+    "lng": 35.2145,
+    "estimatedPrice": 55,
+    "priceVerifiedNote": {
+      "he": "מחיר משוער ל-1–2 משחקים כולל נעליים (בדקו תעריף ערב/סופ\"ש)",
+      "ar": "سعر تقديري لجولة أو جولتين مع الأحذية",
+      "en": "Estimated for 1–2 games including shoe rental"
+    },
+    "durationMinutes": 75,
+    "suitableFor": ["couple", "friends", "family", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "12:00", "close": "23:30" },
+        "1": { "open": "12:00", "close": "23:30" },
+        "2": { "open": "12:00", "close": "23:30" },
+        "3": { "open": "12:00", "close": "23:30" },
+        "4": { "open": "12:00", "close": "23:59" },
+        "5": { "open": "11:00", "close": "16:00" },
+        "6": { "open": "20:00", "close": "23:59" }
+      },
+      "note": {
+        "he": "שעות משוערות; יש לבדוק פתיחה במוצאי שבת.",
+        "ar": "ساعات تقريبية؛ يُنصح بالتحقق من أوقات مساء السبت.",
+        "en": "Approximate hours; confirm Saturday evening opening."
+      }
+    },
+    "setting": "indoor",
+    "image": "/images/games_hangout.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7524,35.2145",
+    "reservation": {
+      "required": "recommended",
+      "note": { "he": "מומלץ לשריין מסלול לקבוצות ובערבי חמישי/מוצ\"ש", "ar": "يُنصح بحجز مسار للمجموعات مساء الخميس والسبت", "en": "Recommended to reserve lanes for groups and Thu/Sat nights" }
+    },
+    "studentDiscount": null,
+    "tags": ["indoor", "group-fun", "rainy-day"]
+  },
+  {
+    "id": "escape-room-center",
+    "name": {
+      "he": "חדרי בריחה – מרכז העיר ירושלים",
+      "ar": "غرف الهروب – وسط مدينة القدس",
+      "en": "Jerusalem Escape Rooms – City Center"
+    },
+    "description": {
+      "he": "חוויית פתרון חידות מאתגרת וקבוצתית למשך שעה במתחם חדרי הבריחה במרכז העיר – מעולה לגיבוש חברים או דייט מקורי.",
+      "ar": "تجربة حل ألغاز جماعية مشوقة لمدة ساعة في وسط المدينة، ممتازة للأصدقاء أو موعد مختلف.",
+      "en": "Interactive 60-minute puzzle and teamwork challenge in downtown Jerusalem—great for friend groups, student teams, or creative dates."
+    },
+    "category": "games",
+    "neighborhood": { "he": "מרכז העיר", "ar": "وسط المدينة", "en": "City Center" },
+    "address": { "he": "אגריפס 42 / אזור מרכז העיר, ירושלים", "ar": "أغريباس 42 / وسط المدينة، القدس", "en": "42 Agrippas St area, City Center, Jerusalem" },
+    "lat": 31.7834,
+    "lng": 35.2151,
+    "estimatedPrice": 115,
+    "priceVerifiedNote": {
+      "he": "הערכה למשתתף בקבוצה של 3–5 שחקנים (תלוי בחדר ובגודל הקבוצה)",
+      "ar": "تقدير للشخص ضمن مجموعة من 3-5 لاعبين",
+      "en": "Estimated per player in a group of 3–5 (varies by room & group size)"
+    },
+    "durationMinutes": 75,
+    "suitableFor": ["couple", "friends", "family", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "10:00", "close": "23:00" },
+        "1": { "open": "10:00", "close": "23:00" },
+        "2": { "open": "10:00", "close": "23:00" },
+        "3": { "open": "10:00", "close": "23:00" },
+        "4": { "open": "10:00", "close": "23:30" },
+        "5": { "open": "10:00", "close": "15:00" },
+        "6": { "open": "19:30", "close": "23:30" }
+      },
+      "note": {
+        "he": "פועל בתיאום מראש בלבד; שעות משוערות.",
+        "ar": "يعمل بالحجز المسبق فقط؛ ساعات تقريبية.",
+        "en": "By advance booking only; approximate operating window."
+      }
+    },
+    "setting": "indoor",
+    "image": "/images/games_hangout.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7834,35.2151",
+    "reservation": {
+      "required": "required",
+      "note": { "he": "חובה להזמין תור מראש מול חדר הבריחה", "ar": "الحجز المسبق إلزامي", "en": "Advance reservation required" }
+    },
+    "studentDiscount": null,
+    "tags": ["indoor", "teamwork", "puzzles"]
+  },
+  {
+    "id": "snooker-lincoln-jlm",
+    "name": {
+      "he": "ביליארד וסנוקר – מרכז העיר / תלפיות",
+      "ar": "بلياردو وسنوكر – القدس",
+      "en": "Billiards & Snooker Lounge – Jerusalem"
+    },
+    "description": {
+      "he": "שולחנות ביליארד וסנוקר באווירה צעירה עם מוזיקה ומשקאות – מושלם לסגור שעתיים של צחוקים ותחרות ידידותית.",
+      "ar": "طاولات بلياردو وسنوكر بأجواء شبابية وموسيقى ومشروبات لقضاء وقت ممتع مع الأصدقاء.",
+      "en": "Relaxed billiards and snooker tables with music and drinks—ideal for a friendly tournament with friends."
+    },
+    "category": "games",
+    "neighborhood": { "he": "תלפיות", "ar": "تلبيوت", "en": "Talpiot" },
+    "address": { "he": "יד חרוצים 16, תלפיות, ירושלים", "ar": "ياد حاروتسيم 16، تلبيوت، القدس", "en": "16 Yad Harutzim St, Talpiot, Jerusalem" },
+    "lat": 31.7538,
+    "lng": 35.2162,
+    "estimatedPrice": 50,
+    "priceVerifiedNote": {
+      "he": "מחיר משוער לאדם לשעה וחצי שולחן + משקה",
+      "ar": "سعر تقديري للشخص لساعة ونصف ومشروب",
+      "en": "Estimated per person for shared table time + drink"
+    },
+    "durationMinutes": 90,
+    "suitableFor": ["couple", "friends", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "16:00", "close": "23:59" },
+        "1": { "open": "16:00", "close": "23:59" },
+        "2": { "open": "16:00", "close": "23:59" },
+        "3": { "open": "16:00", "close": "23:59" },
+        "4": { "open": "16:00", "close": "23:59" },
+        "5": { "open": "14:00", "close": "23:59" },
+        "6": { "open": "16:00", "close": "23:59" }
+      },
+      "note": {
+        "he": "שעות פעילות משוערות (בעיקר אחה\"צ וערב).",
+        "ar": "ساعات تقريبية (بعد الظهر والمساء أساساً).",
+        "en": "Approximate afternoon & evening hours."
+      }
+    },
+    "setting": "indoor",
+    "image": "/images/games_hangout.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7538,35.2162",
+    "reservation": {
+      "required": "recommended",
+      "note": { "he": "מומלץ להזמין שולחן בסופי שבוע", "ar": "يُنصح بحجز طاولة في عطلة نهاية الأسبوع", "en": "Recommended on weekend nights" }
+    },
+    "studentDiscount": null,
+    "tags": ["indoor", "evening", "friends"]
+  },
+  {
+    "id": "board-games-night-nachlaot",
+    "name": {
+      "he": "ערב משחקי קופסה ובילוי חברתי – מתחם התחנה",
+      "ar": "أمسية ألعاب لوحية ولقاء اجتماعي – المحطة الأولى",
+      "en": "Social Hangout & Board Games – First Station Deck"
+    },
+    "description": {
+      "he": "מפגש חברים קליל על דק העץ של התחנה הראשונה עם משחקי קופסה, קלפים או שחמט ענק ציבורי, קפה ונשנושים.",
+      "ar": "لقاء ممتع على الساحة الخشبية للمحطة الأولى مع ألعاب لوحية وشطرنج عملاق ومقاهٍ محيطة.",
+      "en": "Laid-back social hangout at the First Station wooden plaza featuring giant outdoor chess, tables for board games, and nearby cafes."
+    },
+    "category": "games",
+    "neighborhood": { "he": "בקעה / תחנה ראשונה", "ar": "البقعة / المحطة الأولى", "en": "Baka / First Station" },
+    "address": { "he": "דוד רמז 4, התחנה הראשונה, ירושלים", "ar": "دافيد ريمز 4، المحطة الأولى، القدس", "en": "4 David Remez St, First Station, Jerusalem" },
+    "lat": 31.7672,
+    "lng": 35.2241,
+    "estimatedPrice": 25,
+    "priceVerifiedNote": {
+      "he": "השימוש במתחם חינם; ~₪25 למשקה או נשנוש",
+      "ar": "الساحة مجانية؛ ~25 شيكل لمشروب أو وجبة خفيفة",
+      "en": "Plaza is free; ~25 ILS optional for coffee or snack"
+    },
+    "durationMinutes": 90,
+    "suitableFor": ["couple", "friends", "family", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "09:00", "close": "23:00" },
+        "1": { "open": "09:00", "close": "23:00" },
+        "2": { "open": "09:00", "close": "23:00" },
+        "3": { "open": "09:00", "close": "23:00" },
+        "4": { "open": "09:00", "close": "23:30" },
+        "5": { "open": "09:00", "close": "23:00" },
+        "6": { "open": "09:00", "close": "23:00" }
+      },
+      "note": {
+        "he": "המרחב פתוח בכל ימות השבוע.",
+        "ar": "الساحة مفتوحة طوال أيام الأسبوع.",
+        "en": "Open plaza throughout the week."
+      }
+    },
+    "setting": "outdoor",
+    "image": "/images/games_hangout.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7672,35.2241",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה", "ar": "لا حاجة للحجز", "en": "No reservation needed" }
+    },
+    "studentDiscount": null,
+    "tags": ["budget", "shabbat-open", "social"]
+  },
+  {
+    "id": "gazelle-valley-park",
+    "name": {
+      "he": "פארק עמק הצבאים – טבע עירוני וצבאים חופשיים",
+      "ar": "منتزه وادي الغزلان – طبيعة حضرية وغزلان",
+      "en": "Gazelle Valley Park – Urban Wildlife Reserve"
+    },
+    "description": {
+      "he": "שמורת טבע עירונית מדהימה בלב ירושלים עם אגמים קטנים, עמדות תצפית, שבילי הליכה ועדר צבאים ארצישראליים חופשיים.",
+      "ar": "محمية طبيعية رائعة في قلب القدس تضم بركاً مائية ومسارات مشي ومراقبة لقطيع الغزلان البرية.",
+      "en": "Breathtaking urban wildlife reserve in the heart of Jerusalem with ponds, walking trails, bird hides, and a free-roaming herd of mountain gazelles."
+    },
+    "category": "nature",
+    "neighborhood": { "he": "גבעת מרדכי / קטמון", "ar": "غفعات مردخاي / القطمون", "en": "Givat Mordechai / Katamon" },
+    "address": { "he": "דרך הרצוג פינת צומת פת, ירושלים", "ar": "طريق هرتسوغ قرب تقاطع بات، القدس", "en": "Herzog Rd near Pat Junction, Jerusalem" },
+    "lat": 31.7586,
+    "lng": 35.1932,
+    "estimatedPrice": 0,
+    "priceVerifiedNote": {
+      "he": "כניסה חופשית לכולם",
+      "ar": "دخول مجاني للجميع",
+      "en": "Free admission for all visitors"
+    },
+    "durationMinutes": 75,
+    "suitableFor": ["alone", "couple", "friends", "family", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "06:30", "close": "19:00" },
+        "1": { "open": "06:30", "close": "19:00" },
+        "2": { "open": "06:30", "close": "19:00" },
+        "3": { "open": "06:30", "close": "19:00" },
+        "4": { "open": "06:30", "close": "19:00" },
+        "5": { "open": "06:30", "close": "18:00" },
+        "6": { "open": "06:30", "close": "19:00" }
+      },
+      "note": {
+        "he": "פתוח מהזריחה עד השקיעה (שעת הסגירה משתנה לפי עונה).",
+        "ar": "مفتوح من الشروق حتى الغروب (تتغير ساعة الإغلاق موسمياً).",
+        "en": "Open sunrise to sunset (closing time varies by season)."
+      }
+    },
+    "setting": "outdoor",
+    "image": "/images/gazelle_valley_nature.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7586,35.1932",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה", "ar": "لا حاجة للحجز", "en": "No reservation needed" }
+    },
+    "studentDiscount": null,
+    "tags": ["free", "wildlife", "shabbat-open", "peaceful"]
+  },
+  {
+    "id": "jerusalem-botanical-gardens",
+    "name": {
+      "he": "הגנים הבוטניים האוניברסיטאיים – גבעת רם",
+      "ar": "الحدائق النباتية الجامعية – غفعات رام",
+      "en": "Jerusalem Botanical Gardens – Givat Ram"
+    },
+    "description": {
+      "he": "גן בוטני רחב ידיים עם אלפי מיני צמחים מרחבי העולם, אגם, חממה טרופית ושבילי רוגע צמוד לקמפוס גבעת רם.",
+      "ar": "حديقة نباتية واسعة تضم آلاف النباتات من أنحاء العالم وبحيرة ودفيئة استوائية بجانب حرم غفعات رام.",
+      "en": "Expansive living museum of flora from six continents with a tranquil pond, tropical conservatory, and scenic paths next to Givat Ram."
+    },
+    "category": "nature",
+    "neighborhood": { "he": "גבעת רם / ניות", "ar": "غفعات رام / نايوت", "en": "Givat Ram / Nayot" },
+    "address": { "he": "זלמן שניאור 1, ירושלים", "ar": "زلمان شنيئور 1، القدس", "en": "1 Zalman Shneur St, Jerusalem" },
+    "lat": 31.7689,
+    "lng": 35.2007,
+    "estimatedPrice": 35,
+    "priceVerifiedNote": {
+      "he": "הערכה לכרטיס כניסה (תעריף סטודנטים מופחת בהצגת תעודה)",
+      "ar": "تقدير لتذكرة الدخول (سعر مخفض للطلاب عند إبراز البطاقة)",
+      "en": "Estimated entry ticket (reduced student rate with valid ID)"
+    },
+    "durationMinutes": 90,
+    "suitableFor": ["alone", "couple", "friends", "family", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "09:00", "close": "17:00" },
+        "1": { "open": "09:00", "close": "17:00" },
+        "2": { "open": "09:00", "close": "17:00" },
+        "3": { "open": "09:00", "close": "17:00" },
+        "4": { "open": "09:00", "close": "17:00" },
+        "5": { "open": "09:00", "close": "15:00" },
+        "6": { "open": "09:00", "close": "17:00" }
+      },
+      "note": {
+        "he": "שעות משוערות (משתנות בין קיץ לחורף ואירועי ערב).",
+        "ar": "ساعات تقريبية تتغير بين الصيف والشتاء.",
+        "en": "Approximate hours (vary between summer/winter and special evening events)."
+      }
+    },
+    "setting": "outdoor",
+    "image": "/images/gazelle_valley_nature.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7689,35.2007",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "רכישת כרטיס במקום או באתר", "ar": "التذاكر متوفرة عند المدخل أو عبر الموقع", "en": "Tickets at gate or online" }
+    },
+    "studentDiscount": {
+      "verified": true,
+      "text": {
+        "he": "כרטיס מוזל רשמי לסטודנטים בהצגת תעודת סטודנט בתוקף (וכניסה מוזלת/חופשית לחברי אגודת האוניברסיטה העברית במבצעים תקופתיים).",
+        "ar": "تذكرة مخفضة رسمية للطلاب عند إبراز بطاقة طالب سارية.",
+        "en": "Official reduced student ticket with valid student ID."
+      }
+    },
+    "tags": ["botanical", "shabbat-open", "peaceful", "campus-nearby"]
+  },
+  {
+    "id": "ein-kerem-spring-walk",
+    "name": {
+      "he": "טיול בסמטאות עין כרם ומעיין מרים",
+      "ar": "جولة في أزقة عين كارم وعين مريم",
+      "en": "Ein Kerem Village Walk & Mary's Spring"
+    },
+    "description": {
+      "he": "שיטוט קסום בין בתי אבן, עצי זית ותאנה, מדרגות ציוריות ומעיין מרים בכפר ההיסטורי שבקצה המערבי של ירושלים.",
+      "ar": "نزهة ساحرة بين البيوت الحجرية وأشجار الزيتون والتين وعين مريم في قرية عين كارم التاريخية.",
+      "en": "Scenic hillside stroll through stone stairways, olive groves, historic churches, and Mary's Spring in picturesque Ein Kerem."
+    },
+    "category": "nature",
+    "neighborhood": { "he": "עין כרם", "ar": "عين كارم", "en": "Ein Kerem" },
+    "address": { "he": "רחוב המעיין, עין כרם, ירושלים", "ar": "شارع العين، عين كارم، القدس", "en": "HaMa'ayan St, Ein Kerem, Jerusalem" },
+    "lat": 31.7662,
+    "lng": 35.1628,
+    "estimatedPrice": 0,
+    "priceVerifiedNote": {
+      "he": "טיול עצמאי חינמי לגמרי",
+      "ar": "جولة حرة مجانية بالكامل",
+      "en": "Completely free self-guided walk"
+    },
+    "durationMinutes": 90,
+    "suitableFor": ["alone", "couple", "friends", "family"],
+    "openingHours": {
+      "is24Hours": true,
+      "verified": true,
+      "note": {
+        "he": "סמטאות פתוחות בכל שעה; מומלץ בשעות האור.",
+        "ar": "الأزقة مفتوحة دائماً؛ يُفضل زيارتها في وضح النهار.",
+        "en": "Open village lanes 24/7; best enjoyed during daylight hours."
+      }
+    },
+    "setting": "outdoor",
+    "image": "/images/ein_kerem_village.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7662,35.1628",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה", "ar": "لا حاجة للحجز", "en": "No reservation needed" }
+    },
+    "studentDiscount": null,
+    "tags": ["free", "scenic", "photography", "shabbat-open"]
+  },
+  {
+    "id": "jerusalem-bird-observatory",
+    "name": {
+      "he": "התחנה לחקר ציפורי ירושלים",
+      "ar": "محطة مراقبة الطيور في القدس",
+      "en": "Jerusalem Bird Observatory"
+    },
+    "description": {
+      "he": "פנינת טבע שקטה ומפתיעה ממש מאחורי הכנסת עם בריכת ציפורים, מסתור תצפית ומסלול ירוק קצר להפסקת ניקוי ראש.",
+      "ar": "واحة طبيعية هادئة خلف الكنيست مع بركة طيور ومخبأ مراقبة ومسار أخضر قصير للاسترخاء.",
+      "en": "Hidden ecological oasis just behind the Knesset featuring a bird hide, wildlife pond, and short shaded trail."
+    },
+    "category": "nature",
+    "neighborhood": { "he": "קריית הממשלה / גבעת רם", "ar": "قرب الكنيست / غفعات رام", "en": "Knesset / Givat Ram" },
+    "address": { "he": "רוטשילד (מאחורי הכנסת), ירושלים", "ar": "شارع روتشيلد (خلف الكنيست)، القدس", "en": "Rothschild St (behind the Knesset), Jerusalem" },
+    "lat": 31.7785,
+    "lng": 35.2054,
+    "estimatedPrice": 0,
+    "priceVerifiedNote": {
+      "he": "כניסה חופשית (ניתן לתרום בכניסה)",
+      "ar": "دخول مجاني (تبرع اختياري)",
+      "en": "Free admission (optional donation)"
+    },
+    "durationMinutes": 45,
+    "suitableFor": ["alone", "couple", "friends", "family"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "08:00", "close": "17:00" },
+        "1": { "open": "08:00", "close": "17:00" },
+        "2": { "open": "08:00", "close": "17:00" },
+        "3": { "open": "08:00", "close": "17:00" },
+        "4": { "open": "08:00", "close": "17:00" },
+        "5": { "open": "08:00", "close": "15:00" },
+        "6": { "open": "08:00", "close": "17:00" }
+      },
+      "note": {
+        "he": "האתר פתוח לרוב בשעות האור; פעילויות טיבוע בשעות הבוקר.",
+        "ar": "الموقع مفتوح عادة خلال ساعات النهار.",
+        "en": "Grounds typically open during daylight hours."
+      }
+    },
+    "setting": "outdoor",
+    "image": "/images/gazelle_valley_nature.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7785,35.2054",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה לביקור עצמאי", "ar": "لا حاجة للحجز للزيارة الفردية", "en": "No reservation needed for independent visits" }
+    },
+    "studentDiscount": null,
+    "tags": ["free", "quiet", "birds", "shabbat-open"]
+  },
+  {
+    "id": "independence-park-jlm",
+    "name": {
+      "he": "גן העצמאות – פיקניק ומנוחה במרכז",
+      "ar": "حديقة الاستقلال – نزهة واسترخاء في المركز",
+      "en": "Independence Park – Central Lawn & Picnic"
+    },
+    "description": {
+      "he": "מדשאות ירוקות, עצי זית וספסלים שקטים בלב מרכז העיר – מושלם להפסקה עם ספר, פיקניק חברים או קפה טייק-אוויי.",
+      "ar": "مروج خضراء وأشجار زيتون ومقاعد هادئة في قلب المدينة، مثالية للقراءة أو نزهة سريعة مع الأصدقاء.",
+      "en": "Central green park with olive trees, quiet benches, and rolling lawns—perfect for a takeaway coffee, book, or student picnic."
+    },
+    "category": "nature",
+    "neighborhood": { "he": "מרכז העיר / רחביה", "ar": "وسط المدينة / رحافيا", "en": "City Center / Rehavia" },
+    "address": { "he": "אגרון / המלך ג'ורג', ירושלים", "ar": "شارع أغرون / الملك جورج، القدس", "en": "Agron St & King George St, Jerusalem" },
+    "lat": 31.7777,
+    "lng": 35.2190,
+    "estimatedPrice": 0,
+    "priceVerifiedNote": {
+      "he": "כניסה חופשית",
+      "ar": "دخول مجاني",
+      "en": "Free public park"
+    },
+    "durationMinutes": 45,
+    "suitableFor": ["alone", "couple", "friends", "family", "student_group"],
+    "openingHours": {
+      "is24Hours": true,
+      "verified": true,
+      "note": {
+        "he": "פארק ציבורי פתוח 24/7.",
+        "ar": "حديقة عامة مفتوحة 24/7.",
+        "en": "Public park open 24/7."
+      }
+    },
+    "setting": "outdoor",
+    "image": "/images/gazelle_valley_nature.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7777,35.2190",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה", "ar": "لا حاجة للحجز", "en": "No reservation needed" }
+    },
+    "studentDiscount": null,
+    "tags": ["free", "picnic", "central", "shabbat-open"]
+  },
+  {
+    "id": "yemin-moshe-windmill",
+    "name": {
+      "he": "ימין משה, משכנות שאננים וטחנת הרוח",
+      "ar": "يمين موشيه وطاحونة مونتفيوري",
+      "en": "Yemin Moshe, Mishkenot Sha'ananim & Windmill"
+    },
+    "description": {
+      "he": "השכונה הרומנטית ביותר בירושלים – סמטאות אבן מטופחות, מרפסות פורחות, טחנת הרוח של מונטיפיורי ותצפית מרהיבה אל חומות העיר העתיקה.",
+      "ar": "أجمل أزقة حجرية رومانسية في القدس مع طاحونة مونتفيوري وإطلالة ساحرة على أسوار البلدة القديمة.",
+      "en": "Jerusalem's most romantic historic stone alleys, blooming bougainvillea, Montefiore Windmill, and sweeping views of the Old City walls."
+    },
+    "category": "romantic",
+    "neighborhood": { "he": "ימין משה", "ar": "يمين موشيه", "en": "Yemin Moshe" },
+    "address": { "he": "ימין משה / משכנות שאננים, ירושלים", "ar": "يمين موشيه / مشكينوت شعنانيم، القدس", "en": "Yemin Moshe / Montefiore Windmill, Jerusalem" },
+    "lat": 31.7717,
+    "lng": 35.2244,
+    "estimatedPrice": 0,
+    "priceVerifiedNote": {
+      "he": "טיול חופשי וחינמי לגמרי",
+      "ar": "نزهة مجانية بالكامل",
+      "en": "Completely free scenic stroll"
+    },
+    "durationMinutes": 60,
+    "suitableFor": ["alone", "couple", "friends", "family"],
+    "openingHours": {
+      "is24Hours": true,
+      "verified": true,
+      "note": {
+        "he": "השכונה פתוחה תמיד; מומלץ במיוחד בשעת השקיעה ובערב.",
+        "ar": "الحي مفتوح دائماً؛ يُنصح بزيارته وقت الغروب والمساء.",
+        "en": "Open 24/7; magical around sunset and twilight."
+      }
+    },
+    "setting": "outdoor",
+    "image": "/images/yemin_moshe_romantic.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7717,35.2244",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה", "ar": "لا حاجة للحجز", "en": "No reservation needed" }
+    },
+    "studentDiscount": null,
+    "tags": ["free", "sunset", "romantic", "shabbat-open"]
+  },
+  {
+    "id": "haas-promenade-sunset",
+    "name": {
+      "he": "טיילת ארמון הנציב (טיילת האס) – תצפית פנורמית",
+      "ar": "ممشى أرمون هنتسيف – إطلالة بانورامية",
+      "en": "Armon HaNetziv (Haas) Promenade – Panorama"
+    },
+    "description": {
+      "he": "תצפית שקיעה עוצרת נשימה על העיר העתיקה, הר הזיתים ומדבר יהודה – מושלם לדייט שקט, פק\"ל קפה או טיול ערב.",
+      "ar": "إطلالة غروب بانورامية خلابة على البلدة القديمة وجبل الزيتون، مثالية لموعد هادئ أو مشي مسائي.",
+      "en": "Breathtaking panoramic overlook of the Old City and Judean Hills—ideal for a sunset date, thermos coffee, or evening walk."
+    },
+    "category": "romantic",
+    "neighborhood": { "he": "ארמון הנציב", "ar": "أرمون هنتسيف", "en": "Armon HaNetziv" },
+    "address": { "he": "טיילת דניאל ינובסקי / האס, ירושלים", "ar": "ممشى هاس، أرمون هنتسيف، القدس", "en": "Haas Promenade, Armon HaNetziv, Jerusalem" },
+    "lat": 31.7556,
+    "lng": 35.2315,
+    "estimatedPrice": 0,
+    "priceVerifiedNote": {
+      "he": "כניסה חופשית",
+      "ar": "دخول مجاني",
+      "en": "Free public promenade"
+    },
+    "durationMinutes": 55,
+    "suitableFor": ["alone", "couple", "friends", "family"],
+    "openingHours": {
+      "is24Hours": true,
+      "verified": true,
+      "note": {
+        "he": "טיילת פתוחה 24/7 ומוארת בערב.",
+        "ar": "ممشى مفتوح 24/7 ومضاء مساءً.",
+        "en": "Open 24/7 with evening lighting."
+      }
+    },
+    "setting": "outdoor",
+    "image": "/images/hero_jerusalem.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7556,35.2315",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה", "ar": "لا حاجة للحجز", "en": "No reservation needed" }
+    },
+    "studentDiscount": null,
+    "tags": ["free", "sunset", "viewpoint", "shabbat-open"]
+  },
+  {
+    "id": "jerusalem-cinematheque",
+    "name": {
+      "he": "סינמטק ירושלים – קולנוע איכותי ותצפית",
+      "ar": "سينماتك القدس – سينما وإطلالة على المدينة",
+      "en": "Jerusalem Cinematheque – Indie Cinema & Terrace"
+    },
+    "description": {
+      "he": "הקרנות קולנוע ישראלי ובינלאומי איכותי מעל גיא בן הינום, עם מרפסת תצפית רומנטית מול חומות העיר העתיקה.",
+      "ar": "عروض سينمائية فنية محلية وعالمية مع شرفة رائعة تطل على أسوار البلدة القديمة.",
+      "en": "Curated art-house and international cinema overlooking the Hinnom Valley and Old City walls, with a romantic terrace cafe."
+    },
+    "category": "romantic",
+    "neighborhood": { "he": "גיא בן הינום / אבו תור", "ar": "وادي الربابة / أبو طور", "en": "Hinnom Valley / Abu Tor" },
+    "address": { "he": "דרך חברון 11, ירושלים", "ar": "طريق الخليل 11، القدس", "en": "11 Hebron Rd, Jerusalem" },
+    "lat": 31.7700,
+    "lng": 35.2261,
+    "estimatedPrice": 44,
+    "priceVerifiedNote": {
+      "he": "מחיר משוער לכרטיס סרט (יש הנחת סטודנטים רשמית)",
+      "ar": "سعر تقديري لتذكرة فيلم (يوجد خصم رسمي للطلاب)",
+      "en": "Estimated movie ticket price (official student discount available)"
+    },
+    "durationMinutes": 120,
+    "suitableFor": ["alone", "couple", "friends"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "10:00", "close": "22:30" },
+        "1": { "open": "10:00", "close": "22:30" },
+        "2": { "open": "10:00", "close": "22:30" },
+        "3": { "open": "10:00", "close": "22:30" },
+        "4": { "open": "10:00", "close": "23:00" },
+        "5": { "open": "10:00", "close": "23:00" },
+        "6": { "open": "10:00", "close": "23:00" }
+      },
+      "note": {
+        "he": "שעות הקרנות משתנות מדי יום; יש לבדוק לוח סרטים באתר הסינמטק.",
+        "ar": "أوقات العروض تتغير يومياً؛ يُرجى مراجعة جدول الأفلام.",
+        "en": "Screening times vary daily; check Cinematheque schedule before going."
+      }
+    },
+    "setting": "indoor",
+    "image": "/images/yemin_moshe_romantic.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7700,35.2261",
+    "reservation": {
+      "required": "recommended",
+      "note": { "he": "מומלץ לרכוש כרטיסים מראש אונליין", "ar": "يُنصح بشراء التذاكر مسبقاً عبر الإنترنت", "en": "Recommended to book screening tickets online" }
+    },
+    "studentDiscount": {
+      "verified": true,
+      "text": {
+        "he": "כרטיסי סטודנט ומנויים מוזלים רשמיים בסינמטק ירושלים בהצגת תעודת סטודנט.",
+        "ar": "تذاكر واشتراكات مخفضة رسمياً للطلاب في سينماتك القدس.",
+        "en": "Official discounted student tickets and memberships at Jerusalem Cinematheque with student ID."
+      }
+    },
+    "tags": ["cinema", "shabbat-open", "date-night", "indoor"]
+  },
+  {
+    "id": "hansen-house-courtyard",
+    "name": {
+      "he": "בית הנסן – חצר תרבות, תערוכות ובית קפה",
+      "ar": "بيت هانسن – ساحة ثقافية ومعارض ومقهى",
+      "en": "Hansen House – Design Center & Garden Courtyard"
+    },
+    "description": {
+      "he": "מבנה אבן היסטורי יפהפה בטלביה שהפך למרכז עיצוב, מדיה וטכנולוגיה עם תערוכות חינמיות, חצר פנימית קסומה ובית קפה.",
+      "ar": "مبنى حجري تاريخي في الطالبية تحول إلى مركز للتصميم والثقافة مع معارض مجانية وفناء ساحر ومقهى.",
+      "en": "Stunning historic limestone compound in Talbiya now hosting free design & media exhibitions, a serene courtyard garden, and a cafe."
+    },
+    "category": "romantic",
+    "neighborhood": { "he": "טלביה", "ar": "الطالبية", "en": "Talbiya" },
+    "address": { "he": "גדליהו אלון 14, ירושלים", "ar": "غدالياهو ألون 14، الطالبية، القدس", "en": "14 Gdalyahu Alon St, Talbiya, Jerusalem" },
+    "lat": 31.7676,
+    "lng": 35.2165,
+    "estimatedPrice": 0,
+    "priceVerifiedNote": {
+      "he": "הכניסה לחצר ולתערוכות חינם (קפה אופציונלי בחצר ~₪25–45)",
+      "ar": "الدخول للساحة والمعارض مجاني (المقهى اختياري ~25-45 شيكل)",
+      "en": "Courtyard & exhibitions are free (optional courtyard cafe ~25–45 ILS)"
+    },
+    "durationMinutes": 70,
+    "suitableFor": ["alone", "couple", "friends", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "10:00", "close": "18:00" },
+        "1": { "open": "10:00", "close": "18:00" },
+        "2": { "open": "10:00", "close": "18:00" },
+        "3": { "open": "10:00", "close": "18:00" },
+        "4": { "open": "10:00", "close": "18:00" },
+        "5": { "open": "10:00", "close": "14:00" },
+        "6": { "open": "10:00", "close": "16:00" }
+      },
+      "note": {
+        "he": "שעות הגלריה משוערות (סגור ברוב ימי ראשון או שני בחלק מהתערוכות – בדקו באתר בית הנסן).",
+        "ar": "ساعات المعرض تقريبية؛ يُرجى التحقق من الموقع قبل الزيارة.",
+        "en": "Approximate gallery hours; verify current exhibition schedule before visiting."
+      }
+    },
+    "setting": "both",
+    "image": "/images/cafe_jerusalem.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7676,35.2165",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "כניסה חופשית ללא הזמנה", "ar": "دخول حر بدون حجز", "en": "Free walk-in entry" }
+    },
+    "studentDiscount": null,
+    "tags": ["free", "design", "courtyard", "shabbat-open"]
+  },
+  {
+    "id": "israel-museum",
+    "name": {
+      "he": "מוזיאון ישראל – אמנות, ארכיאולוגיה וגן פסלים",
+      "ar": "متحف إسرائيل – فنون وآثار وحديقة منحوتات",
+      "en": "The Israel Museum – Art, Archaeology & Sculpture Garden"
+    },
+    "description": {
+      "he": "המוזיאון הגדול והמרשים במדינה: היכל הספר, דגם ירושלים מתקופת בית שני, אמנות מודרנית וגן פסלים פתוח לנוף הירושלמי.",
+      "ar": "أكبر متحف ثقافي وفني في البلاد يضم معارض أثرية وفنّاً حديثاً وحديقة منحوتات مطلة على تلال القدس.",
+      "en": "World-class cultural campus featuring the Shrine of the Book, Second Temple model, contemporary art wings, and an open-air sculpture garden."
+    },
+    "category": "culture",
+    "neighborhood": { "he": "גבעת רם / קריית המוזיאונים", "ar": "غفعات رام / حي المتاحف", "en": "Givat Ram / Museum Row" },
+    "address": { "he": "שדרות רופין 11, ירושלים", "ar": "شارع روبين 11، القدس", "en": "11 Derech Ruppin, Jerusalem" },
+    "lat": 31.7725,
+    "lng": 35.2045,
+    "estimatedPrice": 39,
+    "priceVerifiedNote": {
+      "he": "מחיר משוער לכרטיס סטודנט (~₪39) / מבוגר (~₪54–62); בדקו תעריף עדכני באתר המוזיאון",
+      "ar": "سعر تقديري لتذكرة الطالب (~39 شيكل) / البالغ (~54-62 شيكل)",
+      "en": "Estimated student ticket (~39 ILS) / adult (~54–62 ILS); verify current prices on official site"
+    },
+    "durationMinutes": 150,
+    "suitableFor": ["alone", "couple", "friends", "family", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "10:00", "close": "17:00" },
+        "1": { "open": "10:00", "close": "17:00" },
+        "2": { "open": "16:00", "close": "21:00" },
+        "3": { "open": "10:00", "close": "17:00" },
+        "4": { "open": "10:00", "close": "17:00" },
+        "5": { "open": "10:00", "close": "14:00" },
+        "6": { "open": "10:00", "close": "17:00" }
+      },
+      "note": {
+        "he": "שעות משוערות (ביום שלישי לרוב פתוח אחה\"צ-ערב); מומלץ לבדוק באתר המוזיאון.",
+        "ar": "ساعات تقريبية (الثلاثاء عادة مفتوح بعد الظهر والمساء)؛ تحقق من الموقع الرسمي.",
+        "en": "Approximate hours (Tuesdays typically open late afternoon/evening); verify on museum website."
+      }
+    },
+    "setting": "both",
+    "image": "/images/israel_museum_culture.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7725,35.2045",
+    "reservation": {
+      "required": "recommended",
+      "note": { "he": "מומלץ להזמין כרטיסים מראש באתר בחגים ובסופי שבוע", "ar": "يُنصح بحجز التذاكر مسبقاً عبر الموقع", "en": "Online tickets recommended on weekends and holidays" }
+    },
+    "studentDiscount": {
+      "verified": true,
+      "text": {
+        "he": "הנחת סטודנט רשמית בקופות ובאתר בהצגת תעודת סטודנט בתוקף.",
+        "ar": "خصم رسمي للطلاب عند إبراز بطاقة طالب سارية.",
+        "en": "Official reduced student admission with valid student ID."
+      }
+    },
+    "tags": ["museum", "art", "shabbat-open", "campus-nearby"]
+  },
+  {
+    "id": "tower-of-david",
+    "name": {
+      "he": "מוזיאון מגדל דוד – שער יפו ותצפית 360°",
+      "ar": "متحف قلعة داود – باب الخليل وإطلالة 360°",
+      "en": "Tower of David Museum – Citadel & 360° View"
+    },
+    "description": {
+      "he": "המצודה ההיסטורית המחודשת בשער יפו המספרת את סיפורה של ירושלים לאורך אלפי שנים, כולל עלייה לתצפית מרהיבה על העיר.",
+      "ar": "القلعة التاريخية المجددة عند باب الخليل التي تروي تاريخ القدس عبر آلاف السنين مع إطلالة بانورامية رائعة.",
+      "en": "Newly renewed historic citadel at Jaffa Gate telling Jerusalem's multi-millennial story with an unforgettable rooftop panorama."
+    },
+    "category": "culture",
+    "neighborhood": { "he": "העיר העתיקה / שער יפו", "ar": "البلدة القديمة / باب الخليل", "en": "Old City / Jaffa Gate" },
+    "address": { "he": "שער יפו, העיר העתיקה, ירושלים", "ar": "باب الخليل، البلدة القديمة، القدس", "en": "Jaffa Gate, Old City, Jerusalem" },
+    "lat": 31.7763,
+    "lng": 35.2284,
+    "estimatedPrice": 35,
+    "priceVerifiedNote": {
+      "he": "הערכה לכרטיס סטודנט (~₪35) / מבוגר (~₪50); בדקו באתר המוזיאון",
+      "ar": "تقدير لتذكرة الطالب (~35 شيكل) / البالغ (~50 شيكل)",
+      "en": "Estimated student ticket (~35 ILS) / adult (~50 ILS); verify online"
+    },
+    "durationMinutes": 105,
+    "suitableFor": ["alone", "couple", "friends", "family", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "09:00", "close": "17:00" },
+        "1": { "open": "09:00", "close": "17:00" },
+        "2": { "open": "09:00", "close": "17:00" },
+        "3": { "open": "09:00", "close": "17:00" },
+        "4": { "open": "09:00", "close": "17:00" },
+        "5": { "open": "09:00", "close": "14:00" },
+        "6": { "open": "09:00", "close": "17:00" }
+      },
+      "note": {
+        "he": "שעות יום משוערות; יש לבדוק באתר לגבי מופע הלילה ושעות עדכניות.",
+        "ar": "ساعات نهارية تقريبية؛ تحقق من الموقع لعروض المساء.",
+        "en": "Approximate daytime hours; check official site for Night Experience shows."
+      }
+    },
+    "setting": "both",
+    "image": "/images/hero_jerusalem.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7763,35.2284",
+    "reservation": {
+      "required": "recommended",
+      "note": { "he": "מומלץ להזמין כרטיס מראש באתר", "ar": "يُنصح بحجز التذاكر مسبقاً", "en": "Recommended to reserve tickets online" }
+    },
+    "studentDiscount": {
+      "verified": true,
+      "text": {
+        "he": "הנחת סטודנט רשמית לכניסה למוזיאון בהצגת תעודת סטודנט בתוקף.",
+        "ar": "خصم رسمي للطلاب عند إبراز بطاقة الطالب.",
+        "en": "Official student discount on museum admission with valid student ID."
+      }
+    },
+    "tags": ["history", "panorama", "shabbat-open"]
+  },
+  {
+    "id": "bible-lands-museum",
+    "name": {
+      "he": "מוזיאון ארצות המקרא – היסטוריה עתיקה",
+      "ar": "متحف بلدان التوراة – حضارات قديمة",
+      "en": "Bible Lands Museum Jerusalem"
+    },
+    "description": {
+      "he": "מסע מרתק בין תרבויות המזרח הקדום – מצרים, בבל, יוון ורומא – בבניין רגוע ונעים בסמוך למוזיאון ישראל.",
+      "ar": "رحلة شيقة بين حضارات الشرق القديم مثل مصر وبابل واليونان وروما قرب متحف إسرائيل.",
+      "en": "Fascinating journey through ancient Near Eastern civilizations—Egypt, Babylon, Persia, Greece, and Rome—next to the Israel Museum."
+    },
+    "category": "culture",
+    "neighborhood": { "he": "גבעת רם / קריית המוזיאונים", "ar": "غفعات رام / حي المتاحف", "en": "Givat Ram / Museum Row" },
+    "address": { "he": "שמואל סטפן וייז 21, ירושלים", "ar": "شموئيل ستيفن فايز 21، القدس", "en": "21 Shmuel Stefan Wise St, Jerusalem" },
+    "lat": 31.7749,
+    "lng": 35.2022,
+    "estimatedPrice": 35,
+    "priceVerifiedNote": {
+      "he": "מחיר משוער לסטודנט (~₪35) / מבוגר (~₪44)",
+      "ar": "سعر تقديري للطالب (~35 شيكل) / للبالغ (~44 شيكل)",
+      "en": "Estimated student (~35 ILS) / adult (~44 ILS)"
+    },
+    "durationMinutes": 90,
+    "suitableFor": ["alone", "couple", "friends", "family", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "10:00", "close": "17:00" },
+        "1": { "open": "10:00", "close": "17:00" },
+        "2": { "open": "10:00", "close": "17:00" },
+        "3": { "open": "10:00", "close": "20:00" },
+        "4": { "open": "10:00", "close": "17:00" },
+        "5": { "open": "10:00", "close": "14:00" },
+        "6": { "open": "10:00", "close": "15:00" }
+      },
+      "note": {
+        "he": "שעות פעילות משוערות; יש לבדוק באתר המוזיאון לפני ביקור.",
+        "ar": "ساعات تقريبية؛ تحقق من الموقع الرسمي قبل الزيارة.",
+        "en": "Approximate hours; verify on the museum's official site."
+      }
+    },
+    "setting": "indoor",
+    "image": "/images/israel_museum_culture.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7749,35.2022",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "ניתן לרכוש כרטיס בכניסה", "ar": "يمكن شراء التذكرة عند المدخل", "en": "Tickets available at the door" }
+    },
+    "studentDiscount": {
+      "verified": true,
+      "text": {
+        "he": "תעריף סטודנט מוזל רשמי בהצגת תעודה בתוקף.",
+        "ar": "سعر مخفض رسمي للطلاب عند إبراز البطاقة.",
+        "en": "Official reduced student ticket with valid student ID."
+      }
+    },
+    "tags": ["indoor", "museum", "history", "shabbat-open"]
+  },
+  {
+    "id": "bloomfield-science-museum",
+    "name": {
+      "he": "מוזיאון המדע ע\"ש בלומפילד",
+      "ar": "متحف بلومفيلد للعلوم",
+      "en": "Bloomfield Science Museum Jerusalem"
+    },
+    "description": {
+      "he": "תערוכות מדע וטכנולוגיה אינטראקטיביות שאפשר לגעת ולהתנסות בהן – בילוי מקורה, כיפי ומפתיע לחברים, זוגות ומשפחות.",
+      "ar": "معارض علمية وتكنولوجية تفاعلية يمكن لمسها وتجربتها، ممتعة للأصدقاء والعائلات والأيام الماطرة.",
+      "en": "Hands-on interactive science and technology exhibits—a playful indoor experience great for students, dates, and families."
+    },
+    "category": "culture",
+    "neighborhood": { "he": "גבעת רם", "ar": "غفعات رام", "en": "Givat Ram" },
+    "address": { "he": "שדרות המוזיאונים 3, גבעת רם, ירושלים", "ar": "شارع المتاحف 3، غفعات رام، القدس", "en": "3 Museum Blvd, Givat Ram, Jerusalem" },
+    "lat": 31.7781,
+    "lng": 35.2004,
+    "estimatedPrice": 52,
+    "priceVerifiedNote": {
+      "he": "הערכה לכרטיס סטודנט (~₪52) / מבוגר (~₪65)",
+      "ar": "تقدير لتذكرة الطالب (~52 شيكل) / البالغ (~65 شيكل)",
+      "en": "Estimated student (~52 ILS) / adult (~65 ILS)"
+    },
+    "durationMinutes": 105,
+    "suitableFor": ["couple", "friends", "family", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": null,
+        "1": { "open": "10:00", "close": "18:00" },
+        "2": { "open": "10:00", "close": "18:00" },
+        "3": { "open": "10:00", "close": "18:00" },
+        "4": { "open": "10:00", "close": "18:00" },
+        "5": { "open": "10:00", "close": "14:00" },
+        "6": { "open": "10:00", "close": "16:00" }
+      },
+      "note": {
+        "he": "שעות משוערות (לרוב סגור בימי ראשון, פתוח בשבת); בדקו באתר לפני הגעה.",
+        "ar": "ساعات تقريبية (غالباً مغلق الأحد ومفتوح السبت)؛ تحقق من الموقع.",
+        "en": "Approximate hours (often closed Sundays, open Saturday); verify online."
+      }
+    },
+    "setting": "indoor",
+    "image": "/images/israel_museum_culture.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7781,35.2004",
+    "reservation": {
+      "required": "recommended",
+      "note": { "he": "מומלץ להזמין כרטיסים מראש בחופשות ובסופי שבוע", "ar": "يُنصح بالحجز المسبق في العطلات", "en": "Advance online tickets recommended on weekends" }
+    },
+    "studentDiscount": {
+      "verified": true,
+      "text": {
+        "he": "הנחת סטודנט רשמית בהצגת תעודת סטודנט בתוקף.",
+        "ar": "خصم رسمي للطلاب عند إبراز بطاقة الطالب.",
+        "en": "Official student discount with valid student ID."
+      }
+    },
+    "tags": ["indoor", "interactive", "science", "campus-nearby"]
+  },
+  {
+    "id": "jerusalem-artists-house",
+    "name": {
+      "he": "בית האמנים ירושלים – גלריות אמנות עכשווית",
+      "ar": "بيت الفنانين في القدس – معارض فن معاصر",
+      "en": "Jerusalem Artists' House – Contemporary Galleries"
+    },
+    "description": {
+      "he": "המבנה ההיסטורי הראשון של בצלאל המציג תערוכות אמנות עכשווית מתחלפות – כניסה חופשית לחלוטין בלב העיר.",
+      "ar": "مبنى بتسلئيل التاريخي الأول الذي يستضيف معارض فنية معاصرة متجددة بدخول مجاني بالكامل.",
+      "en": "Historic original Bezalel building hosting rotating contemporary art exhibitions—completely free admission in central Jerusalem."
+    },
+    "category": "culture",
+    "neighborhood": { "he": "מרכז העיר / רחביה", "ar": "وسط المدينة / رحافيا", "en": "City Center / Rehavia" },
+    "address": { "he": "שמואל הנגיד 12, ירושלים", "ar": "شموئيل هنجيد 12، القدس", "en": "12 Shmuel HaNagid St, Jerusalem" },
+    "lat": 31.7798,
+    "lng": 35.2143,
+    "estimatedPrice": 0,
+    "priceVerifiedNote": {
+      "he": "כניסה חופשית לכל התערוכות",
+      "ar": "دخول مجاني لجميع المعارض",
+      "en": "Free admission to all galleries"
+    },
+    "durationMinutes": 50,
+    "suitableFor": ["alone", "couple", "friends", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": null,
+        "1": { "open": "10:00", "close": "18:00" },
+        "2": { "open": "10:00", "close": "18:00" },
+        "3": { "open": "10:00", "close": "18:00" },
+        "4": { "open": "10:00", "close": "18:00" },
+        "5": { "open": "10:00", "close": "13:00" },
+        "6": { "open": "11:00", "close": "14:00" }
+      },
+      "note": {
+        "he": "שעות משוערות (לרוב סגור בימי ראשון); מומלץ לוודא שעות תערוכה.",
+        "ar": "ساعات تقريبية (غالباً مغلق الأحد)؛ يُنصح بالتحقق.",
+        "en": "Approximate hours (typically closed Sundays); verify before visiting."
+      }
+    },
+    "setting": "indoor",
+    "image": "/images/israel_museum_culture.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7798,35.2143",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "כניסה חופשית ללא הזמנה", "ar": "دخول مجاني بدون حجز", "en": "Free walk-in entry" }
+    },
+    "studentDiscount": null,
+    "tags": ["free", "art", "indoor", "quiet"]
+  },
+  {
+    "id": "mamilla-avenue",
+    "name": {
+      "he": "שדרות אלרוב ממילא – שופינג וטיילת פתוחה",
+      "ar": "شارع ماميلا – تسوق وممشى حجري مفتوح",
+      "en": "Mamilla Avenue – Open-Air Shopping Promenade"
+    },
+    "description": {
+      "he": "שדרת חנויות מעוצבת באבן ירושלמית עם מותגי אופנה, גלריות רחוב ובתי קפה, צעדים ספורים משער יפו.",
+      "ar": "ممشى تسوق أنيق من الحجر المقدسي يضم متاجر أزياء ومقاهي وأعمالاً فنية على بُعد خطوات من باب الخليل.",
+      "en": "Stylish pedestrian limestone promenade lined with fashion stores, outdoor sculptures, and cafes steps from Jaffa Gate."
+    },
+    "category": "shopping",
+    "neighborhood": { "he": "ממילא", "ar": "ماميلا", "en": "Mamilla" },
+    "address": { "he": "שדרות אלרוב ממילא, ירושלים", "ar": "ممشى ماميلا، القدس", "en": "Alrov Mamilla Avenue, Jerusalem" },
+    "lat": 31.7778,
+    "lng": 35.2248,
+    "estimatedPrice": 0,
+    "priceVerifiedNote": {
+      "he": "שיטוט חופשי (תקציב קניות אופציונלי לפי בחירה)",
+      "ar": "التنزه مجاني (ميزانية التسوق اختيارية)",
+      "en": "Free to stroll (shopping spend optional)"
+    },
+    "durationMinutes": 75,
+    "suitableFor": ["alone", "couple", "friends", "family"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "09:30", "close": "21:30" },
+        "1": { "open": "09:30", "close": "21:30" },
+        "2": { "open": "09:30", "close": "21:30" },
+        "3": { "open": "09:30", "close": "21:30" },
+        "4": { "open": "09:30", "close": "22:00" },
+        "5": { "open": "09:00", "close": "14:30" },
+        "6": { "open": "20:00", "close": "23:00" }
+      },
+      "note": {
+        "he": "השדרה פתוחה תמיד להליכה; רוב החנויות סגורות בשבת ונפתחות במוצ\"ש.",
+        "ar": "الممشى مفتوح دائماً؛ معظم المتاجر تغلق السبت وتفتح مساءً.",
+        "en": "Promenade is always open to walk; most shops close for Shabbat and reopen Saturday night."
+      }
+    },
+    "setting": "outdoor",
+    "image": "/images/shopping_mamilla.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7778,35.2248",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה", "ar": "لا حاجة للحجز", "en": "No reservation needed" }
+    },
+    "studentDiscount": null,
+    "tags": ["free", "promenade", "fashion"]
+  },
+  {
+    "id": "bezalel-vintage-boutiques",
+    "name": {
+      "he": "רחוב בצלאל וש\"ץ – חנויות וינטג', יד שנייה ועיצוב",
+      "ar": "شارع بتسلئيل وشاتس – متاجر فينتج وتصميم محلي",
+      "en": "Bezalel & Schatz Streets – Vintage & Indie Shops"
+    },
+    "description": {
+      "he": "האזור הכי צעיר ויצירתי במרכז העיר: חנויות יד שנייה, תקליטים, ספרים משומשים ומעצבים ירושלמים עצמאיים.",
+      "ar": "أكثر شوارع القدس شبابية وإبداعاً بمتاجر الملابس المستعملة والكتب والتصاميم المحلية.",
+      "en": "Jerusalem's creative indie hub packed with vintage thrift stores, used bookshops, vinyl records, and local designers."
+    },
+    "category": "shopping",
+    "neighborhood": { "he": "מרכז העיר / נחלאות", "ar": "وسط المدينة / نحلاؤوت", "en": "City Center / Nachlaot" },
+    "address": { "he": "רחוב בצלאל ורחוב ש\"ץ, ירושלים", "ar": "شارع بتسلئيل وشارع شاتس، القدس", "en": "Bezalel St & Schatz St, Jerusalem" },
+    "lat": 31.7810,
+    "lng": 35.2155,
+    "estimatedPrice": 50,
+    "priceVerifiedNote": {
+      "he": "תקציב משוער לפריט וינטג' או ספר (השיטוט חופשי)",
+      "ar": "ميزانية تقديرية لقطعة فينتج أو كتاب (التجول مجاني)",
+      "en": "Estimated for a thrift find or book (browsing is free)"
+    },
+    "durationMinutes": 60,
+    "suitableFor": ["alone", "couple", "friends", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "10:00", "close": "19:30" },
+        "1": { "open": "10:00", "close": "19:30" },
+        "2": { "open": "10:00", "close": "19:30" },
+        "3": { "open": "10:00", "close": "19:30" },
+        "4": { "open": "10:00", "close": "20:00" },
+        "5": { "open": "09:30", "close": "14:30" },
+        "6": null
+      },
+      "note": {
+        "he": "שעות משוערות של רוב הבוטיקים (סגור בשבת); בימי שישי מתקיים לעיתים יריד אמנים בבצלאל.",
+        "ar": "ساعات تقريبية لمعظم المتاجر (مغلقة السبت)؛ يقام سوق فني أيام الجمعة أحياناً.",
+        "en": "Approximate boutique hours (closed Saturday); Friday arts & crafts fair often takes place on Bezalel."
+      }
+    },
+    "setting": "both",
+    "image": "/images/shopping_mamilla.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7810,35.2155",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה", "ar": "لا حاجة للحجز", "en": "No reservation needed" }
+    },
+    "studentDiscount": null,
+    "tags": ["vintage", "indie", "student-vibe"]
+  },
+  {
+    "id": "malha-mall",
+    "name": {
+      "he": "קניון עזריאלי ירושלים (מלחה)",
+      "ar": "مجمع عزرائيلي القدس (المالحة)",
+      "en": "Azrieli Jerusalem Mall (Malha)"
+    },
+    "description": {
+      "he": "קניון ממוזג וגדול בדרום-מערב העיר עם חנויות אופנה, טכנולוגיה, ספרים ומתחם אוכל – פתרון נוח לימים חמים או גשומים.",
+      "ar": "مركز تسوق داخلي كبير يضم متاجر الأزياء والإلكترونيات والكتب والمطاعم، مناسب للأيام الحارة أو الماطرة.",
+      "en": "Large indoor shopping mall in southwest Jerusalem with fashion, electronics, bookstores, and a food court—convenient in rain or heat."
+    },
+    "category": "shopping",
+    "neighborhood": { "he": "מלחה", "ar": "المالحة", "en": "Malha" },
+    "address": { "he": "דרך אגודת ספורט בית\"ר 1, ירושלים", "ar": "طريق أغودات سبورت بيتار 1، المالحة، القدس", "en": "1 Derech Agudat Sport Beitar, Malha, Jerusalem" },
+    "lat": 31.7519,
+    "lng": 35.1873,
+    "estimatedPrice": 80,
+    "priceVerifiedNote": {
+      "he": "הערכה לשופינג קליל וקפה (הכניסה חופשית)",
+      "ar": "تقدير لتسوق خفيف وقهوة (الدخول مجاني)",
+      "en": "Estimated for light shopping & coffee (entry is free)"
+    },
+    "durationMinutes": 90,
+    "suitableFor": ["alone", "couple", "friends", "family"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "09:30", "close": "22:00" },
+        "1": { "open": "09:30", "close": "22:00" },
+        "2": { "open": "09:30", "close": "22:00" },
+        "3": { "open": "09:30", "close": "22:00" },
+        "4": { "open": "09:30", "close": "22:00" },
+        "5": { "open": "09:00", "close": "15:00" },
+        "6": { "open": "20:00", "close": "23:00" }
+      },
+      "note": {
+        "he": "שעות משוערות (סגור בשבת, נפתח במוצ\"ש).",
+        "ar": "ساعات تقريبية (مغلق السبت ويفتح مساءً).",
+        "en": "Approximate hours (closed Shabbat, reopens Saturday evening)."
+      }
+    },
+    "setting": "indoor",
+    "image": "/images/shopping_mamilla.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7519,35.1873",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה", "ar": "لا حاجة للحجز", "en": "No reservation needed" }
+    },
+    "studentDiscount": null,
+    "tags": ["indoor", "rainy-day", "mall"]
+  },
+  {
+    "id": "national-library-israel",
+    "name": {
+      "he": "הספרייה הלאומית של ישראל – אולם הקריאה החדש",
+      "ar": "المكتبة الوطنية – قاعة القراءة الحديثة",
+      "en": "National Library of Israel – New Reading Hall"
+    },
+    "description": {
+      "he": "מבנה אדריכלי עוצר נשימה עם אולמות לימוד מוארים, שקעי חשמל, Wi-Fi חינמי, שקט מושלם ותערוכות תרבות בחינם.",
+      "ar": "تحفة معمارية حديثة تضم قاعات دراسة مضيئة وواي فاي مجاني وهدوءاً مثالياً ومعارض ثقافية مجانية.",
+      "en": "Architectural masterpiece with sunlit wooden study halls, power outlets, free Wi-Fi, calm focus, and free cultural exhibitions."
+    },
+    "category": "studying",
+    "neighborhood": { "he": "קריית הלאום / גבעת רם", "ar": "قرب الكنيست / غفعات رام", "en": "National Quarter / Givat Ram" },
+    "address": { "he": "שדרות קפלן 1, ירושלים", "ar": "شارع كابلان 1، القدس", "en": "1 Kaplan St, Jerusalem" },
+    "lat": 31.7752,
+    "lng": 35.2067,
+    "estimatedPrice": 0,
+    "priceVerifiedNote": {
+      "he": "כניסה חופשית לציבור ולסטודנטים",
+      "ar": "دخول مجاني للجمهور والطلاب",
+      "en": "Free admission for public and students"
+    },
+    "durationMinutes": 120,
+    "suitableFor": ["alone", "friends", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "09:00", "close": "20:00" },
+        "1": { "open": "09:00", "close": "20:00" },
+        "2": { "open": "09:00", "close": "20:00" },
+        "3": { "open": "09:00", "close": "20:00" },
+        "4": { "open": "09:00", "close": "20:00" },
+        "5": { "open": "09:00", "close": "14:00" },
+        "6": null
+      },
+      "note": {
+        "he": "שעות משוערות (סגור בשבת); יש לבדוק זמני כניסה לאולמות הקריאה באתר הספרייה.",
+        "ar": "ساعات تقريبية (مغلقة السبت)؛ تحقق من ساعات قاعات القراءة في الموقع.",
+        "en": "Approximate hours (closed Saturday); verify reading-room hours on NLI website."
+      }
+    },
+    "setting": "indoor",
+    "image": "/images/study_library.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7752,35.2067",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "כניסה חופשית לאולמות הקריאה (סיורים מודרכים דורשים הרשמה)", "ar": "دخول حر لقاعات القراءة", "en": "Free entry to reading halls (guided tours require booking)" }
+    },
+    "studentDiscount": {
+      "verified": true,
+      "text": {
+        "he": "כניסה ושימוש חופשי מלא במרחבי הלימוד, Wi-Fi ושקעים לכל הסטודנטים.",
+        "ar": "دخول مجاني بالكامل لقاعات الدراسة والإنترنت للطلاب.",
+        "en": "Completely free study space, Wi-Fi, and reader registration for all students."
+      }
+    },
+    "tags": ["free", "wifi", "quiet", "indoor", "study"]
+  },
+  {
+    "id": "mount-scopus-bloomfield-library",
+    "name": {
+      "he": "ספריית בלומפילד למדעי הרוח והחברה – הר הצופים",
+      "ar": "مكتبة بلومفيلد – حرم جبل المشارف",
+      "en": "Bloomfield Library – Mount Scopus Campus"
+    },
+    "description": {
+      "he": "ספרייה אוניברסיטאית רחבת ידיים עם קומות שקטות, חדרי למידה קבוצתיים ותצפית מרהיבה להרי ירושלים ומדבר יהודה.",
+      "ar": "مكتبة جامعية واسعة تضم طوابق هادئة وغرف دراسة جماعية وإطلالات رائعة من جبل المشارف.",
+      "en": "Spacious Mount Scopus campus library featuring quiet study floors, group rooms, and panoramic views of Jerusalem and the Judean Desert."
+    },
+    "category": "studying",
+    "neighborhood": { "he": "הר הצופים", "ar": "جبل المشارف", "en": "Mount Scopus" },
+    "address": { "he": "האוניברסיטה העברית, הר הצופים, ירושלים", "ar": "الجامعة العبرية، جبل المشارف، القدس", "en": "Hebrew University, Mount Scopus, Jerusalem" },
+    "lat": 31.7929,
+    "lng": 35.2435,
+    "estimatedPrice": 0,
+    "priceVerifiedNote": {
+      "he": "חינם לסטודנטים (אורחים חיצוניים נדרשים להירשם בכניסה לקמפוס)",
+      "ar": "مجاني للطلاب (الزوار الخارجيون يحتاجون لتسجيل عند البوابة)",
+      "en": "Free for students (external visitors check campus entry rules)"
+    },
+    "durationMinutes": 120,
+    "suitableFor": ["alone", "friends", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "08:30", "close": "20:00" },
+        "1": { "open": "08:30", "close": "20:00" },
+        "2": { "open": "08:30", "close": "20:00" },
+        "3": { "open": "08:30", "close": "20:00" },
+        "4": { "open": "08:30", "close": "20:00" },
+        "5": { "open": "08:30", "close": "13:00" },
+        "6": null
+      },
+      "note": {
+        "he": "שעות משוערות בתקופת סמסטר (מורחבות בתקופת מבחנים, סגור בשבת).",
+        "ar": "ساعات تقريبية خلال الفصل الدراسي (تُمدد في فترة الامتحانات).",
+        "en": "Approximate semester hours (often extended during exams; closed Saturday)."
+      }
+    },
+    "setting": "indoor",
+    "image": "/images/study_library.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7929,35.2435",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "חדרי למידה קבוצתיים לסטודנטים מוזמנים דרך מערכת הספרייה", "ar": "غرف الدراسة الجماعية تُحجز عبر نظام المكتبة", "en": "Group study rooms bookable via library portal" }
+    },
+    "studentDiscount": {
+      "verified": true,
+      "text": {
+        "he": "גישה חופשית לסטודנטים עם תעודת סטודנט בתוקף.",
+        "ar": "دخول مجاني للطلاب عند إبراز بطاقة الطالب.",
+        "en": "Free access for students with valid student ID."
+      }
+    },
+    "tags": ["free", "campus", "wifi", "quiet", "indoor"]
+  },
+  {
+    "id": "harman-science-library",
+    "name": {
+      "he": "ספריית הרמן למדעי הטבע – גבעת רם",
+      "ar": "مكتبة هرمان للعلوم الطبيعية – غفعات رام",
+      "en": "Harman Science Library – Givat Ram"
+    },
+    "description": {
+      "he": "מרחב לימוד מודרני, ממוזג ושקט בקמפוס ספרא עם אזורי עבודה אישיים וקבוצתיים בין שיעורים.",
+      "ar": "مساحة دراسة حديثة وهادئة في حرم غفعات رام للعمل الفردي والجماعي بين المحاضرات.",
+      "en": "Modern, quiet study library on the Givat Ram science campus with solo carrels and collaborative student tables."
+    },
+    "category": "studying",
+    "neighborhood": { "he": "גבעת רם", "ar": "غفعات رام", "en": "Givat Ram" },
+    "address": { "he": "קמפוס ספרא, גבעת רם, ירושלים", "ar": "حرم صفرا، غفعات رام، القدس", "en": "Safra Campus, Givat Ram, Jerusalem" },
+    "lat": 31.7763,
+    "lng": 35.1972,
+    "estimatedPrice": 0,
+    "priceVerifiedNote": {
+      "he": "כניסה חופשית לסטודנטים",
+      "ar": "دخول مجاني للطلاب",
+      "en": "Free for students"
+    },
+    "durationMinutes": 90,
+    "suitableFor": ["alone", "friends", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "08:30", "close": "20:00" },
+        "1": { "open": "08:30", "close": "20:00" },
+        "2": { "open": "08:30", "close": "20:00" },
+        "3": { "open": "08:30", "close": "20:00" },
+        "4": { "open": "08:30", "close": "20:00" },
+        "5": { "open": "08:30", "close": "12:30" },
+        "6": null
+      },
+      "note": {
+        "he": "שעות משוערות (סגור בשבת); יש לבדוק לוח שעות סמסטר/חופשה.",
+        "ar": "ساعات تقريبية (مغلقة السبت)؛ تحقق من جدول الفصل الدراسي.",
+        "en": "Approximate semester hours (closed Saturday)."
+      }
+    },
+    "setting": "indoor",
+    "image": "/images/study_library.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7763,35.1972",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה לשולחנות קריאה", "ar": "لا حاجة للحجز لطاولات القراءة", "en": "No reservation needed for general seating" }
+    },
+    "studentDiscount": {
+      "verified": true,
+      "text": {
+        "he": "גישה חופשית לסטודנטים בהצגת תעודה.",
+        "ar": "دخول مجاني للطلاب ببطاقة الطالب.",
+        "en": "Free student access with valid ID."
+      }
+    },
+    "tags": ["free", "campus", "wifi", "indoor"]
+  },
+  {
+    "id": "beit-alliance-cowork",
+    "name": {
+      "he": "בית אליאנס – מרחב יצירה, קהילה ולמידה",
+      "ar": "بيت أليانس – مساحة إبداع ودراسة مجتمعية",
+      "en": "Beit Alliance – Creative Community & Study Hub"
+    },
+    "description": {
+      "he": "מבנה אבן היסטורי מלא חיים ליד שוק מחנה יהודה עם מרחבי עבודה ולימוד פתוחים, סטודיואים לאמנים וחצר נעימה.",
+      "ar": "مبنى تاريخي حيوي قرب سوق محني يهودا يضم مساحات عمل ودراسة مفتوحة واستوديوهات فنية وفناءً جميلاً.",
+      "en": "Vibrant historic stone building near the Shuk featuring open creative study/coworking corners, artist studios, and a sunny courtyard."
+    },
+    "category": "studying",
+    "neighborhood": { "he": "מרכז העיר / מחנה יהודה", "ar": "وسط المدينة / محني يهودا", "en": "City Center / Mahane Yehuda" },
+    "address": { "he": "כי\"ח 5, ירושלים", "ar": "شارع كياح 5، القدس", "en": "5 Kiach St, Jerusalem" },
+    "lat": 31.7844,
+    "lng": 35.2149,
+    "estimatedPrice": 0,
+    "priceVerifiedNote": {
+      "he": "כניסה חופשית למרחבים הציבוריים",
+      "ar": "دخول مجاني للمساحات العامة",
+      "en": "Free public entry to open spaces"
+    },
+    "durationMinutes": 90,
+    "suitableFor": ["alone", "friends", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "09:00", "close": "20:00" },
+        "1": { "open": "09:00", "close": "20:00" },
+        "2": { "open": "09:00", "close": "20:00" },
+        "3": { "open": "09:00", "close": "20:00" },
+        "4": { "open": "09:00", "close": "20:00" },
+        "5": { "open": "09:00", "close": "14:00" },
+        "6": null
+      },
+      "note": {
+        "he": "שעות פעילות משוערות; אירועי ערב משתנים לפי לוח הפעילות.",
+        "ar": "ساعات تقريبية؛ تختلف الأنشطة المسائية حسب البرنامج.",
+        "en": "Approximate hours; evening community events vary."
+      }
+    },
+    "setting": "both",
+    "image": "/images/study_library.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7844,35.2149",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "כניסה חופשית", "ar": "دخول حر", "en": "Walk-in friendly" }
+    },
+    "studentDiscount": null,
+    "tags": ["free", "creative", "wifi", "student-hub"]
+  },
+  {
+    "id": "jlm-central-library-bell-park",
+    "name": {
+      "he": "ספריית בית העם / מרכז ז'ראר בכר – לימוד שקט",
+      "ar": "مكتبة بيت هاعام المركزية – دراسة هادئة",
+      "en": "Beit Ha'am Central Public Library"
+    },
+    "description": {
+      "he": "הספרייה העירונית המרכזית ברחוב בצלאל – קרובה לבצלאל ולמכללת הדסה, עם שולחנות לימוד, Wi-Fi ומזגן בחינם.",
+      "ar": "المكتبة العامة المركزية في شارع بتسلئيل قرب الكليات مع طاولات دراسة وواي فاي وتكييف مجاناً.",
+      "en": "Central municipal library on Bezalel St, steps from Bezalel & Hadassah campuses—quiet tables, A/C, and free Wi-Fi."
+    },
+    "category": "studying",
+    "neighborhood": { "he": "מרכז העיר", "ar": "وسط المدينة", "en": "City Center" },
+    "address": { "he": "בצלאל 11, ירושלים", "ar": "شارع بتسلئيل 11، القدس", "en": "11 Bezalel St, Jerusalem" },
+    "lat": 31.7810,
+    "lng": 35.2142,
+    "estimatedPrice": 0,
+    "priceVerifiedNote": {
+      "he": "כניסה חופשית לחלוטין",
+      "ar": "دخول مجاني بالكامل",
+      "en": "Completely free municipal library"
+    },
+    "durationMinutes": 90,
+    "suitableFor": ["alone", "friends", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "09:00", "close": "19:00" },
+        "1": { "open": "09:00", "close": "19:00" },
+        "2": { "open": "09:00", "close": "19:00" },
+        "3": { "open": "09:00", "close": "19:00" },
+        "4": { "open": "09:00", "close": "19:00" },
+        "5": { "open": "09:00", "close": "12:30" },
+        "6": null
+      },
+      "note": {
+        "he": "שעות משוערות (סגור בשבת); יש לבדוק שעות פתיחה עירוניות עדכניות.",
+        "ar": "ساعات تقريبية (مغلقة السبت)؛ تحقق من ساعات البلدية.",
+        "en": "Approximate hours (closed Saturday); confirm municipal schedule."
+      }
+    },
+    "setting": "indoor",
+    "image": "/images/study_library.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7810,35.2142",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה", "ar": "لا حاجة للحجز", "en": "No reservation needed" }
+    },
+    "studentDiscount": null,
+    "tags": ["free", "quiet", "wifi", "indoor"]
+  },
+  {
+    "id": "mount-scopus-botanical-garden",
+    "name": {
+      "he": "הגן הבוטני הלאומי – הר הצופים",
+      "ar": "الحديقة النباتية الوطنية – جبل المشارف",
+      "en": "National Botanical Garden – Mount Scopus"
+    },
+    "description": {
+      "he": "גן טבעי שקט בתוך קמפוס הר הצופים עם צמחיית ארץ ישראל, מערת ניקנור העתיקה וספסלים מוצלים להפסקה בין הרצאות.",
+      "ar": "حديقة طبيعية هادئة داخل حرم جبل المشارف تضم نباتات محلية ومقاعد مظللة للاستراحة بين المحاضرات.",
+      "en": "Peaceful native-flora botanical garden right inside Mount Scopus campus with shaded benches and the ancient Cave of Nicanor."
+    },
+    "category": "nature",
+    "neighborhood": { "he": "הר הצופים", "ar": "جبل المشارف", "en": "Mount Scopus" },
+    "address": { "he": "קמפוס הר הצופים, האוניברסיטה העברית, ירושלים", "ar": "حرم جبل المشارف، الجامعة العبرية، القدس", "en": "Mount Scopus Campus, Hebrew University, Jerusalem" },
+    "lat": 31.7945,
+    "lng": 35.2423,
+    "estimatedPrice": 0,
+    "priceVerifiedNote": {
+      "he": "כניסה חופשית",
+      "ar": "دخول مجاني",
+      "en": "Free admission"
+    },
+    "durationMinutes": 45,
+    "suitableFor": ["alone", "couple", "friends", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "08:30", "close": "17:00" },
+        "1": { "open": "08:30", "close": "17:00" },
+        "2": { "open": "08:30", "close": "17:00" },
+        "3": { "open": "08:30", "close": "17:00" },
+        "4": { "open": "08:30", "close": "17:00" },
+        "5": { "open": "08:30", "close": "14:00" },
+        "6": null
+      },
+      "note": {
+        "he": "שעות פעילות משוערות (סגור בשבת).",
+        "ar": "ساعات تقريبية (مغلق يوم السبت).",
+        "en": "Approximate daytime hours (closed Saturday)."
+      }
+    },
+    "setting": "outdoor",
+    "image": "/images/gazelle_valley_nature.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7945,35.2423",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה", "ar": "لا حاجة للحجز", "en": "No reservation needed" }
+    },
+    "studentDiscount": null,
+    "tags": ["free", "campus", "quiet", "nature"]
+  },
+  {
+    "id": "mount-scopus-amphitheater-view",
+    "name": {
+      "he": "האמפיתיאטרון בהר הצופים – תצפית מדבר יהודה",
+      "ar": "مدرج جبل المشارف – إطلالة صحراء يهودا",
+      "en": "Mount Scopus Amphitheater Overlook"
+    },
+    "description": {
+      "he": "נקודת תצפית מדהימה וחינמית המשקיפה על מדבר יהודה, ים המלח והרי מואב – קלאסי להפסקת קפה קצרה או דייט שקיעה.",
+      "ar": "نقطة إطلالة خلابة ومجانية تطل على الصحراء والبحر الميت، مثالية لاستراحة سريعة أو موعد غروب.",
+      "en": "Iconic open-air stone amphitheater overlooking the Judean Desert and Dead Sea hills—perfect for a study break or golden-hour date."
+    },
+    "category": "romantic",
+    "neighborhood": { "he": "הר הצופים", "ar": "جبل المشارف", "en": "Mount Scopus" },
+    "address": { "he": "גן הטבע והאמפיתיאטרון, הר הצופים, ירושלים", "ar": "المدرج، حرم جبل المشارف، القدس", "en": "Mount Scopus Amphitheater, Jerusalem" },
+    "lat": 31.7940,
+    "lng": 35.2462,
+    "estimatedPrice": 0,
+    "priceVerifiedNote": {
+      "he": "כניסה חופשית",
+      "ar": "دخول مجاني",
+      "en": "Free access"
+    },
+    "durationMinutes": 35,
+    "suitableFor": ["alone", "couple", "friends", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "08:00", "close": "19:00" },
+        "1": { "open": "08:00", "close": "19:00" },
+        "2": { "open": "08:00", "close": "19:00" },
+        "3": { "open": "08:00", "close": "19:00" },
+        "4": { "open": "08:00", "close": "19:00" },
+        "5": { "open": "08:00", "close": "15:00" },
+        "6": null
+      },
+      "note": {
+        "he": "תלוי בשעות הפתיחה של קמפוס הר הצופים.",
+        "ar": "تعتمد على ساعات عمل حرم جبل المشارف.",
+        "en": "Subject to Mount Scopus campus access hours."
+      }
+    },
+    "setting": "outdoor",
+    "image": "/images/hero_jerusalem.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7940,35.2462",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה", "ar": "لا حاجة للحجز", "en": "No reservation needed" }
+    },
+    "studentDiscount": null,
+    "tags": ["free", "campus", "viewpoint", "sunset"]
+  },
+  {
+    "id": "liberty-bell-park",
+    "name": {
+      "he": "גן הפעמון – סקייטפארק, דשא ותיאטרון פתוח",
+      "ar": "حديقة الجرس – تزلج ومروج واسعة",
+      "en": "Liberty Bell Park – Skatepark & Green Lawns"
+    },
+    "description": {
+      "he": "פארק תוסס ליד המושבה הגרמנית וימין משה עם סקייטפארק מקצועי, מדשאות גדולות, שולחנות פינג-פונג ומתחמי ישיבה.",
+      "ar": "حديقة حيوية قرب المستعمرة الألمانية تضم ساحة تزلج ومروجاً خضراء وطاولات تنس طاولة.",
+      "en": "Energetic park between German Colony and Yemin Moshe featuring a skatepark, outdoor ping-pong tables, basketball, and shady lawns."
+    },
+    "category": "sports",
+    "neighborhood": { "he": "טלביה / המושבה הגרמנית", "ar": "الطالبية / المستعمرة الألمانية", "en": "Talbiya / German Colony" },
+    "address": { "he": "ז'בוטינסקי פינת המלך דוד, ירושלים", "ar": "تقاطع جابوتنسكي والملك داود، القدس", "en": "Jabotinsky St & King David St, Jerusalem" },
+    "lat": 31.7703,
+    "lng": 35.2225,
+    "estimatedPrice": 0,
+    "priceVerifiedNote": {
+      "he": "כניסה חופשית",
+      "ar": "دخول مجاني",
+      "en": "Free public park"
+    },
+    "durationMinutes": 50,
+    "suitableFor": ["alone", "friends", "family", "student_group"],
+    "openingHours": {
+      "is24Hours": true,
+      "verified": true,
+      "note": {
+        "he": "פארק ציבורי פתוח 24/7.",
+        "ar": "حديقة عامة مفتوحة 24/7.",
+        "en": "Public park open 24/7."
+      }
+    },
+    "setting": "outdoor",
+    "image": "/images/sports_sacher.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7703,35.2225",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה", "ar": "لا حاجة للحجز", "en": "No reservation needed" }
+    },
+    "studentDiscount": null,
+    "tags": ["free", "skatepark", "ping-pong", "shabbat-open"]
+  },
+  {
+    "id": "cafe-aroma-emek-refaim",
+    "name": {
+      "he": "בתי הקפה של עמק רפאים – המושבה הגרמנית",
+      "ar": "مقاهي عيمك رفائيم – المستعمرة الألمانية",
+      "en": "Emek Refaim Street Cafes – German Colony"
+    },
+    "description": {
+      "he": "שדרת בתי הקפה המוצלת והירוקה של המושבה הגרמנית – אידיאלית לקפה בוקר, עבודה על לפטופ או שיחה ארוכה עם חברים.",
+      "ar": "شارع المقاهي المظلل بالأشجار في المستعمرة الألمانية، مثالي لقهوة الصباح أو جلسة هادئة مع الأصدقاء.",
+      "en": "Tree-lined avenue of charming stone-house cafes in the German Colony—perfect for morning espresso, laptop work, or catching up."
+    },
+    "category": "coffee",
+    "neighborhood": { "he": "המושבה הגרמנית", "ar": "المستعمرة الألمانية", "en": "German Colony" },
+    "address": { "he": "עמק רפאים 35, ירושלים", "ar": "شارع عيمك رفائيم 35، القدس", "en": "35 Emek Refaim St, Jerusalem" },
+    "lat": 31.7634,
+    "lng": 35.2186,
+    "estimatedPrice": 32,
+    "priceVerifiedNote": {
+      "he": "מחיר משוער לקפה ומאפה",
+      "ar": "سعر تقديري لقهوة ومعجنات",
+      "en": "Estimated for coffee & pastry"
+    },
+    "durationMinutes": 55,
+    "suitableFor": ["alone", "couple", "friends", "family", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "07:30", "close": "22:00" },
+        "1": { "open": "07:30", "close": "22:00" },
+        "2": { "open": "07:30", "close": "22:00" },
+        "3": { "open": "07:30", "close": "22:00" },
+        "4": { "open": "07:30", "close": "22:30" },
+        "5": { "open": "07:30", "close": "14:30" },
+        "6": null
+      },
+      "note": {
+        "he": "שעות משוערות; מרבית בתי הקפה ברחוב כשרים וסגורים בשבת.",
+        "ar": "ساعات تقريبية؛ أغلب المقاهي تغلق يوم السبت.",
+        "en": "Approximate hours; most cafes along Emek Refaim are closed on Saturday."
+      }
+    },
+    "setting": "both",
+    "image": "/images/cafe_jerusalem.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7634,35.2186",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה", "ar": "لا حاجة للحجز", "en": "No reservation needed" }
+    },
+    "studentDiscount": null,
+    "tags": ["neighborhood-vibe", "outdoor-seating", "wifi"]
+  },
+  {
+    "id": "old-city-ramparts-walk",
+    "name": {
+      "he": "טיילת החומות – הליכה על חומות העיר העתיקה",
+      "ar": "ممشى الأسوار – السير فوق أسوار البلدة القديمة",
+      "en": "Old City Ramparts Walk"
+    },
+    "description": {
+      "he": "מסלול הליכה ייחודי ממש על גבי חומות העיר העתיקה משער יפו, עם תצפית פנורמית על גגות ירושלים וההיסטוריה שמתחת.",
+      "ar": "مسار مشي فريد فوق أسوار البلدة القديمة بدءاً من باب الخليل مع إطلالات رائعة على أسطح القدس.",
+      "en": "Unforgettable elevated walk right atop the 16th-century Old City walls starting at Jaffa Gate with sweeping rooftop views."
+    },
+    "category": "culture",
+    "neighborhood": { "he": "העיר העתיקה", "ar": "البلدة القديمة", "en": "Old City" },
+    "address": { "he": "שער יפו – כניסה לטיילת החומות, ירושלים", "ar": "باب الخليل – مدخل ممشى الأسوار، القدس", "en": "Jaffa Gate Ramparts Entrance, Jerusalem" },
+    "lat": 31.7766,
+    "lng": 35.2279,
+    "estimatedPrice": 25,
+    "priceVerifiedNote": {
+      "he": "מחיר משוער לכרטיס כניסה (~₪25; תעריף מוזל לסטודנטים)",
+      "ar": "سعر تقديري لتذكرة الدخول (~25 شيكل؛ يوجد سعر مخفض للطلاب)",
+      "en": "Estimated ticket (~25 ILS; reduced student rate available)"
+    },
+    "durationMinutes": 60,
+    "suitableFor": ["alone", "couple", "friends", "family", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "09:00", "close": "16:00" },
+        "1": { "open": "09:00", "close": "16:00" },
+        "2": { "open": "09:00", "close": "16:00" },
+        "3": { "open": "09:00", "close": "16:00" },
+        "4": { "open": "09:00", "close": "16:00" },
+        "5": { "open": "09:00", "close": "14:00" },
+        "6": { "open": "09:00", "close": "16:00" }
+      },
+      "note": {
+        "he": "שעות משוערות (בקיץ פתוח מאוחר יותר); יש לבדוק תנאי מזג אוויר.",
+        "ar": "ساعات تقريبية (تمتد صيفاً)؛ يُنصح بمراعاة الطقس.",
+        "en": "Approximate hours (extended in summer); check weather conditions."
+      }
+    },
+    "setting": "outdoor",
+    "image": "/images/hero_jerusalem.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7766,35.2279",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "כרטיסים בקופה בשער יפו או באתר פמ\"י", "ar": "التذاكر عند مدخل باب الخليل", "en": "Tickets at Jaffa Gate entrance or online" }
+    },
+    "studentDiscount": {
+      "verified": true,
+      "text": {
+        "he": "כרטיס מוזל רשמי לסטודנטים בהצגת תעודה בתוקף.",
+        "ar": "تذكرة مخفضة رسمية للطلاب عند إبراز البطاقة.",
+        "en": "Official reduced student ticket with valid student ID."
+      }
+    },
+    "tags": ["views", "history", "shabbat-open"]
+  },
+  {
+    "id": "islamic-art-museum",
+    "name": {
+      "he": "המוזיאון לאמנות האסלאם – טלביה",
+      "ar": "متحف الفن الإسلامي – الطالبية",
+      "en": "Museum for Islamic Art – Talbiya"
+    },
+    "description": {
+      "he": "אוסף מרשים של אמנות אסלאמית עתיקה, קליגרפיה, קרמיקה ותצוגת השעונים ההיסטוריים המפורסמת בעולם.",
+      "ar": "مجموعة رائعة من الفن الإسلامي العريق والخط العربي والخزف ومجموعة الساعات التاريخية الشهيرة.",
+      "en": "Exquisite collection of Islamic art, calligraphy, ceramics, and one of the world's finest antique watch and clock collections."
+    },
+    "category": "culture",
+    "neighborhood": { "he": "טלביה / קטמון", "ar": "الطالبية / القطمون", "en": "Talbiya / Katamon" },
+    "address": { "he": "הפלמ\"ח 2, ירושלים", "ar": "شارع البلماح 2، القدس", "en": "2 HaPalmach St, Jerusalem" },
+    "lat": 31.7686,
+    "lng": 35.2132,
+    "estimatedPrice": 35,
+    "priceVerifiedNote": {
+      "he": "הערכה לכרטיס סטודנט (~₪35) / מבוגר (~₪48); בחלק מימי השבת יש כניסה מוזלת/חינמית במבצעים",
+      "ar": "تقدير لتذكرة الطالب (~35 شيكل) / البالغ (~48 شيكل)",
+      "en": "Estimated student (~35 ILS) / adult (~48 ILS)"
+    },
+    "durationMinutes": 90,
+    "suitableFor": ["alone", "couple", "friends", "family", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": null,
+        "1": { "open": "10:00", "close": "15:00" },
+        "2": { "open": "10:00", "close": "15:00" },
+        "3": { "open": "10:00", "close": "15:00" },
+        "4": { "open": "10:00", "close": "19:00" },
+        "5": { "open": "10:00", "close": "14:00" },
+        "6": { "open": "10:00", "close": "16:00" }
+      },
+      "note": {
+        "he": "שעות משוערות (לרוב סגור בימי ראשון, פתוח בחמישי בערב ובשבת); יש לוודא באתר המוזיאון.",
+        "ar": "ساعات تقريبية (غالباً مغلق الأحد، مفتوح السبت)؛ تحقق من الموقع الرسمي.",
+        "en": "Approximate hours (often closed Sundays, open Thu evening & Sat); verify on official site."
+      }
+    },
+    "setting": "indoor",
+    "image": "/images/israel_museum_culture.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7686,35.2132",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין חובה להזמין מראש", "ar": "لا حاجة للحجز المسبق", "en": "No advance booking required" }
+    },
+    "studentDiscount": {
+      "verified": true,
+      "text": {
+        "he": "כרטיס כניסה מוזל רשמי לסטודנטים בהצגת תעודת סטודנט בתוקף.",
+        "ar": "تذكرة مخفضة رسمية للطلاب عند إبراز بطاقة الطالب.",
+        "en": "Official reduced student admission with valid student ID."
+      }
+    },
+    "tags": ["indoor", "museum", "art", "shabbat-open"]
+  },
+  {
+    "id": "nachlaot-alley-walk",
+    "name": {
+      "he": "שיטוט בסמטאות נחלאות וציורי הקיר",
+      "ar": "جولة في أزقة نحلاؤوت ورسومات الجدران",
+      "en": "Nachlaot Hidden Courtyards & Street Art Walk"
+    },
+    "description": {
+      "he": "טיול נינוח וחינמי בסמטאות האבן הצרות, חצרות התות, עצי ההדר וגרפיטי צבעוני ממש ליד שוק מחנה יהודה.",
+      "ar": "نزهة مجانية هادئة بين الأزقة الحجرية الضيقة والساحات التاريخية وأشجار التوت قرب سوق محني يهودا.",
+      "en": "Atmospheric free walk through historic limestone courtyards, mulberry trees, and colorful street murals right next to the Shuk."
+    },
+    "category": "romantic",
+    "neighborhood": { "he": "נחלאות", "ar": "نحلاؤوت", "en": "Nachlaot" },
+    "address": { "he": "מזכרת משה / אהל משה, נחלאות, ירושלים", "ar": "أوهيل موشيه، نحلاؤوت، القدس", "en": "Ohel Moshe / Mazkeret Moshe, Nachlaot, Jerusalem" },
+    "lat": 31.7825,
+    "lng": 35.2118,
+    "estimatedPrice": 0,
+    "priceVerifiedNote": {
+      "he": "טיול רגלי חופשי",
+      "ar": "نزهة مشي مجانية",
+      "en": "Free self-guided walk"
+    },
+    "durationMinutes": 50,
+    "suitableFor": ["alone", "couple", "friends", "family", "student_group"],
+    "openingHours": {
+      "is24Hours": true,
+      "verified": true,
+      "note": {
+        "he": "שכונת מגורים פתוחה – אנא שמרו על שקט וכיבוד הפרטיות של התושבים.",
+        "ar": "حي سكني مفتوح – يُرجى احترام هدوء وخصوصية السكان.",
+        "en": "Open residential neighborhood—please keep noise respectful for residents."
+      }
+    },
+    "setting": "outdoor",
+    "image": "/images/yemin_moshe_romantic.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7825,35.2118",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה", "ar": "لا حاجة للحجز", "en": "No reservation needed" }
+    },
+    "studentDiscount": null,
+    "tags": ["free", "photography", "courtyards", "shabbat-open"]
+  },
+  {
+    "id": "falafel-shalom-center",
+    "name": {
+      "he": "פלאפל שלום – מנת סטודנטים קלאסית",
+      "ar": "فلافل شالوم – وجبة سريعة واقتصادية",
+      "en": "Falafel Shalom – Classic Budget Bite"
+    },
+    "description": {
+      "he": "פלאפל פריך וטרי בפיתה חמה עם סלטים וטחינה במרכז העיר – עצירה מהירה, טעימה וידידותית לכיס בין שיעורים.",
+      "ar": "فلافل طازج ومقرمش بخبز ساخن وسلطات وطحينة في وسط المدينة بأسعار اقتصادية للطلاب.",
+      "en": "Crispy, freshly fried falafel stuffed in warm pita with salads and tahini—a fast, delicious budget lunch downtown."
+    },
+    "category": "food",
+    "neighborhood": { "he": "מרכז העיר", "ar": "وسط المدينة", "en": "City Center" },
+    "address": { "he": "בצלאל 34, ירושלים", "ar": "شارع بتسلئيل 34، القدس", "en": "34 Bezalel St, Jerusalem" },
+    "lat": 31.7812,
+    "lng": 35.2121,
+    "estimatedPrice": 24,
+    "priceVerifiedNote": {
+      "he": "מחיר משוער למנת פלאפל בפיתה",
+      "ar": "سعر تقديري لوجبة فلافل",
+      "en": "Estimated price for a falafel pita"
+    },
+    "durationMinutes": 25,
+    "suitableFor": ["alone", "friends", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "10:00", "close": "21:00" },
+        "1": { "open": "10:00", "close": "21:00" },
+        "2": { "open": "10:00", "close": "21:00" },
+        "3": { "open": "10:00", "close": "21:00" },
+        "4": { "open": "10:00", "close": "21:30" },
+        "5": { "open": "10:00", "close": "14:00" },
+        "6": null
+      },
+      "note": {
+        "he": "שעות משוערות (סגור בשבת).",
+        "ar": "ساعات تقريبية (مغلق السبت).",
+        "en": "Approximate hours (closed Saturday)."
+      }
+    },
+    "setting": "both",
+    "image": "/images/jerusalem_food.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7812,35.2121",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "ללא הזמנה", "ar": "بدون حجز", "en": "Walk-in only" }
+    },
+    "studentDiscount": null,
+    "tags": ["budget", "vegan", "quick-bite"]
+  },
+  {
+    "id": "rose-garden-wohl",
+    "name": {
+      "he": "גן הוורדים ע\"ש ווהל – פיקניק ושקט ליד הכנסת",
+      "ar": "حديقة الورود (وول) – هدوء ونزهة قرب الكنيست",
+      "en": "Wohl Rose Park – Peaceful Botanical Lawn"
+    },
+    "description": {
+      "he": "פארק פורח ויפהפה עם מאות זני ורדים, בריכת נוי, מפל מים קטן ומדשאות שקטות במרחק הליכה מגבעת רם והספרייה הלאומית.",
+      "ar": "حديقة مزهرة بمئات أنواع الورود وبركة ماء ومروج هادئة على مسافة مشي من غفعات رام والمكتبة الوطنية.",
+      "en": "Serene landscaped park with hundreds of rose varieties, a tranquil pond, and quiet study-break lawns near Givat Ram."
+    },
+    "category": "nature",
+    "neighborhood": { "he": "קריית הלאום / גבעת רם", "ar": "قرب الكنيست / غفعات رام", "en": "National Quarter / Givat Ram" },
+    "address": { "he": "שדרות בן צבי / קפלן, ירושלים", "ar": "شارع كابلان، القدس", "en": "Kaplan St, Jerusalem" },
+    "lat": 31.7809,
+    "lng": 35.2036,
+    "estimatedPrice": 0,
+    "priceVerifiedNote": {
+      "he": "כניסה חופשית",
+      "ar": "دخول مجاني",
+      "en": "Free public park"
+    },
+    "durationMinutes": 45,
+    "suitableFor": ["alone", "couple", "friends", "family", "student_group"],
+    "openingHours": {
+      "is24Hours": true,
+      "verified": true,
+      "note": {
+        "he": "פתוח 24/7; בשיא הפריחה באביב ובקיץ.",
+        "ar": "مفتوحة 24/7؛ أجمل إزهار في الربيع والصيف.",
+        "en": "Open 24/7; roses bloom brightest in spring & summer."
+      }
+    },
+    "setting": "outdoor",
+    "image": "/images/gazelle_valley_nature.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7809,35.2036",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה", "ar": "لا حاجة للحجز", "en": "No reservation needed" }
+    },
+    "studentDiscount": null,
+    "tags": ["free", "quiet", "campus-nearby", "shabbat-open"]
+  },
+  {
+    "id": "french-hill-coffee-break",
+    "name": {
+      "he": "קפה ומאפה במרכז המסחרי – הגבעה הצרפתית",
+      "ar": "قهوة ومعجنات في مركز التلة الفرنسية",
+      "en": "French Hill Student Coffee & Bakery Stop"
+    },
+    "description": {
+      "he": "עצירת קפה מהירה ונוחה לסטודנטים מהר הצופים והמעונות בגבעה הצרפתית – קפה חם, סנדוויצ'ים וישיבה נעימה.",
+      "ar": "استراحة قهوة سريعة ومريحة لطلاب جبل المشارف وسكن الطلاب في التلة الفرنسية.",
+      "en": "Convenient neighborhood coffee and bakery stop just minutes from Mount Scopus dorms and the Light Rail."
+    },
+    "category": "coffee",
+    "neighborhood": { "he": "הגבעה הצרפתית", "ar": "التلة الفرنسية", "en": "French Hill" },
+    "address": { "he": "ההגנה 13, הגבעה הצרפתית, ירושלים", "ar": "شارع هاغانا 13، التلة الفرنسية، القدس", "en": "13 HaHagana St, French Hill, Jerusalem" },
+    "lat": 31.8045,
+    "lng": 35.2401,
+    "estimatedPrice": 25,
+    "priceVerifiedNote": {
+      "he": "מחיר משוער לקפה ומאפה",
+      "ar": "سعر تقديري لقهوة ومعجنات",
+      "en": "Estimated for coffee & pastry"
+    },
+    "durationMinutes": 35,
+    "suitableFor": ["alone", "couple", "friends", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "07:30", "close": "20:00" },
+        "1": { "open": "07:30", "close": "20:00" },
+        "2": { "open": "07:30", "close": "20:00" },
+        "3": { "open": "07:30", "close": "20:00" },
+        "4": { "open": "07:30", "close": "20:00" },
+        "5": { "open": "07:30", "close": "14:00" },
+        "6": null
+      },
+      "note": {
+        "he": "שעות פעילות משוערות (סגור בשבת).",
+        "ar": "ساعات تقريبية (مغلق السبت).",
+        "en": "Approximate hours (closed Saturday)."
+      }
+    },
+    "setting": "both",
+    "image": "/images/cafe_jerusalem.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.8045,35.2401",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה", "ar": "لا حاجة للحجز", "en": "No reservation needed" }
+    },
+    "studentDiscount": null,
+    "tags": ["budget", "campus-nearby", "quick-break"]
+  },
+  {
+    "id": "beit-hakerem-square-cafes",
+    "name": {
+      "he": "כיכר דניה ובתי הקפה של בית הכרם",
+      "ar": "ساحة ومقاهي بيت هكيرم الهادئة",
+      "en": "Beit HaKerem Neighborhood Cafes & Bakeries"
+    },
+    "description": {
+      "he": "פינת חמד שקטה וירוקה במערב העיר, קרובה למכללת דוד ילין, עזריאלי וגבעת רם – מאפיות שכונתיות, קפה ופינה ללמוד.",
+      "ar": "زاوية هادئة وخضراء في غرب المدينة قرب الكليات، مع مخابز محلية ومقاهٍ مريحة للدراسة.",
+      "en": "Leafy west-side neighborhood cafes and bakeries close to David Yellin, Azrieli College, and Givat Ram."
+    },
+    "category": "coffee",
+    "neighborhood": { "he": "בית הכרם", "ar": "بيت هكيرم", "en": "Beit HaKerem" },
+    "address": { "he": "בית הכרם 29, ירושלים", "ar": "شارع بيت هكيرم 29، القدس", "en": "29 Beit HaKerem St, Jerusalem" },
+    "lat": 31.7796,
+    "lng": 35.1882,
+    "estimatedPrice": 32,
+    "priceVerifiedNote": {
+      "he": "מחיר משוער לקפה ומאפה שכונתי",
+      "ar": "سعر تقديري لقهوة ومعجنات",
+      "en": "Estimated for coffee & baked treat"
+    },
+    "durationMinutes": 50,
+    "suitableFor": ["alone", "couple", "friends", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "07:30", "close": "21:00" },
+        "1": { "open": "07:30", "close": "21:00" },
+        "2": { "open": "07:30", "close": "21:00" },
+        "3": { "open": "07:30", "close": "21:00" },
+        "4": { "open": "07:30", "close": "21:30" },
+        "5": { "open": "07:30", "close": "14:00" },
+        "6": null
+      },
+      "note": {
+        "he": "שעות משוערות (רוב העסקים כשרים וסגורים בשבת).",
+        "ar": "ساعات تقريبية (معظم المقاهي تغلق السبت).",
+        "en": "Approximate hours (most shops closed Saturday)."
+      }
+    },
+    "setting": "both",
+    "image": "/images/cafe_jerusalem.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7796,35.1882",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה", "ar": "لا حاجة للحجز", "en": "No reservation needed" }
+    },
+    "studentDiscount": null,
+    "tags": ["neighborhood-vibe", "campus-nearby", "wifi"]
+  },
+  {
+    "id": "jerusalem-climbing-talpiot",
+    "name": {
+      "he": "קיר טיפוס בולדרינג – תלפיות (הבלוק / פרפורמנס רוק)",
+      "ar": "جدار تسلق بولدرينغ – تلبيوت",
+      "en": "Indoor Bouldering Climbing Gym – Talpiot"
+    },
+    "description": {
+      "he": "אולם טיפוס בולדרינג מקורה ומאתגר לכל הרמות – אימון גוף מלא וכיף אדיר עם חברים או סולו, גם בחורף.",
+      "ar": "صالة تسلق بولدرينغ داخلية لجميع المستويات – تمرين ممتع ومليء بالتحدي مع الأصدقاء أو بمفردك.",
+      "en": "Energetic indoor bouldering gym for beginners and experienced climbers alike—a thrilling full-body workout solo or with friends."
+    },
+    "category": "sports",
+    "neighborhood": { "he": "תלפיות", "ar": "تلبيوت", "en": "Talpiot" },
+    "address": { "he": "האומן 9, תלפיות, ירושלים", "ar": "هاأومان 9، تلبيوت، القدس", "en": "9 HaUman St, Talpiot, Jerusalem" },
+    "lat": 31.7518,
+    "lng": 35.2156,
+    "estimatedPrice": 75,
+    "priceVerifiedNote": {
+      "he": "הערכה לכניסה חד-פעמית כולל השכרת נעלי טיפוס (בדקו הנחת סטודנט בקופה)",
+      "ar": "تقدير لدخول يومي مع استئجار أحذية التسلق",
+      "en": "Estimated day pass including climbing shoe rental"
+    },
+    "durationMinutes": 90,
+    "suitableFor": ["alone", "couple", "friends", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "10:00", "close": "22:30" },
+        "1": { "open": "10:00", "close": "22:30" },
+        "2": { "open": "10:00", "close": "22:30" },
+        "3": { "open": "10:00", "close": "22:30" },
+        "4": { "open": "10:00", "close": "22:30" },
+        "5": { "open": "09:00", "close": "16:00" },
+        "6": { "open": "10:00", "close": "22:00" }
+      },
+      "note": {
+        "he": "שעות פעילות משוערות; יש לבדוק באתר הקיר לפני הגעה.",
+        "ar": "ساعات تقريبية؛ يُرجى التحقق من الموقع قبل الوصول.",
+        "en": "Approximate hours; verify on the gym's website before going."
+      }
+    },
+    "setting": "indoor",
+    "image": "/images/sports_sacher.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7518,35.2156",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "כניסה חופשית לאחר מילוי טופס בטיחות קצר", "ar": "دخول مباشر بعد تعبئة استمارة السلامة", "en": "Walk-in after quick safety waiver" }
+    },
+    "studentDiscount": null,
+    "tags": ["indoor", "climbing", "workout", "rainy-day"]
+  },
+  {
+    "id": "jerusalem-theater-exhibitions",
+    "name": {
+      "he": "תיאטרון ירושלים – תערוכות לובי, ספרים ומופעים",
+      "ar": "مسرح القدس – معارض فنية وعروض ثقافية",
+      "en": "Jerusalem Theatre – Art Lobby & Performing Arts"
+    },
+    "description": {
+      "he": "מרכז התרבות המרכזי בטלביה – אכסדרה מרווחת עם תערוכות אמנות בחינם, חנות ספרים, קפה ומופעי ערב.",
+      "ar": "المركز الثقافي الرئيسي في الطالبية مع معارض فنية مجانية في البهو ومكتبة ومقهى وعروض مسائية.",
+      "en": "Jerusalem's premier performing arts venue in Talbiya with free lobby art exhibitions, bookshop, cafe, and evening shows."
+    },
+    "category": "culture",
+    "neighborhood": { "he": "טלביה", "ar": "الطالبية", "en": "Talbiya" },
+    "address": { "he": "דוד מרכוס 20, ירושלים", "ar": "دافيد ماركوس 20، الطالبية، القدس", "en": "20 David Marcus St, Talbiya, Jerusalem" },
+    "lat": 31.7690,
+    "lng": 35.2155,
+    "estimatedPrice": 0,
+    "priceVerifiedNote": {
+      "he": "כניסה לתערוכות הלובי חינם (כרטיסי מופעים בתשלום בנפרד; קיימים כרטיסי סטודנט מוזלים להצגות נבחרות)",
+      "ar": "دخول معارض البهو مجاني (تذاكر العروض منفصلة مع خصم للطلاب)",
+      "en": "Lobby art galleries are free (performance tickets separate; student tickets often available)"
+    },
+    "durationMinutes": 60,
+    "suitableFor": ["alone", "couple", "friends", "family"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "09:30", "close": "21:30" },
+        "1": { "open": "09:30", "close": "21:30" },
+        "2": { "open": "09:30", "close": "21:30" },
+        "3": { "open": "09:30", "close": "21:30" },
+        "4": { "open": "09:30", "close": "21:30" },
+        "5": { "open": "09:30", "close": "14:00" },
+        "6": { "open": "19:30", "close": "22:30" }
+      },
+      "note": {
+        "he": "שעות משוערות; פתוח במוצ\"ש לפי לוח ההצגות.",
+        "ar": "ساعات تقريبية؛ يفتح مساء السبت حسب العروض.",
+        "en": "Approximate hours; Saturday evening hours follow showtimes."
+      }
+    },
+    "setting": "indoor",
+    "image": "/images/israel_museum_culture.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7690,35.2155",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "תערוכות חינם ללא הזמנה; מופעים דורשים כרטיס מראש", "ar": "المعارض بدون حجز؛ العروض تتطلب تذكرة", "en": "Free walk-in for galleries; advance tickets for performances" }
+    },
+    "studentDiscount": {
+      "verified": true,
+      "text": {
+        "he": "כרטיסי צעירים וסטודנטים מוזלים זמינים לחלק מההצגות והקונצרטים בקופת תיאטרון ירושלים.",
+        "ar": "تذاكر مخفضة للشباب والطلاب متوفرة لعدد من العروض والحفلات.",
+        "en": "Discounted youth & student tickets available for select performances at the box office."
+      }
+    },
+    "tags": ["free", "indoor", "art", "theater"]
+  },
+  {
+    "id": "jerusalem-music-books-jaffa",
+    "name": {
+      "he": "סמטאות המדרחוב – בן יהודה ונחלת שבעה",
+      "ar": "ممشى بن يهودا وأزقة نحلات شيفعاه",
+      "en": "Ben Yehuda Pedestrian Mall & Nahalat Shiva"
+    },
+    "description": {
+      "he": "שיטוט תוסס במדרחוב האבן המרכזי של ירושלים בין חנויות ספרים, מזכרות, אמני רחוב, גלידריות ובוטיקים מקומיים.",
+      "ar": "تجول حيوي في ممشى بن يهودا الحجري بين المكتبات والمتاجر وفناني الشارع والمقاهي.",
+      "en": "Lively stroll through Jerusalem's classic stone pedestrian zone with bookshops, street musicians, boutiques, and local treats."
+    },
+    "category": "shopping",
+    "neighborhood": { "he": "מרכז העיר", "ar": "وسط المدينة", "en": "City Center" },
+    "address": { "he": "מדרחוב בן יהודה, ירושלים", "ar": "ممشى بن يهودا، القدس", "en": "Ben Yehuda Pedestrian St, Jerusalem" },
+    "lat": 31.7815,
+    "lng": 35.2179,
+    "estimatedPrice": 35,
+    "priceVerifiedNote": {
+      "he": "שיטוט חופשי; ~₪35 לפינוק או קנייה קטנה",
+      "ar": "التنزه مجاني؛ ~35 شيكل لمشتريات خفيفة",
+      "en": "Free to walk; ~35 ILS for a small find or treat"
+    },
+    "durationMinutes": 55,
+    "suitableFor": ["alone", "couple", "friends", "family", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "09:30", "close": "21:30" },
+        "1": { "open": "09:30", "close": "21:30" },
+        "2": { "open": "09:30", "close": "21:30" },
+        "3": { "open": "09:30", "close": "21:30" },
+        "4": { "open": "09:30", "close": "22:30" },
+        "5": { "open": "09:00", "close": "14:30" },
+        "6": { "open": "20:00", "close": "23:00" }
+      },
+      "note": {
+        "he": "המדרחוב פתוח תמיד; החנויות סגורות בשבת.",
+        "ar": "الممشى مفتوح دائماً؛ المتاجر تغلق السبت.",
+        "en": "Pedestrian street is open 24/7; shops close for Shabbat."
+      }
+    },
+    "setting": "outdoor",
+    "image": "/images/shopping_mamilla.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7815,35.2179",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה", "ar": "لا حاجة للحجز", "en": "No reservation needed" }
+    },
+    "studentDiscount": null,
+    "tags": ["central", "lively", "budget"]
+  },
+  {
+    "id": "jerusalem-laser-tag-talpiot",
+    "name": {
+      "he": "לייזר טאג / אקשן קבוצתי – ירושלים",
+      "ar": "ليزر تاغ – لعبة جماعية حماسية",
+      "en": "Indoor Laser Tag Arena – Talpiot"
+    },
+    "description": {
+      "he": "קרב לייזר קבוצתי מלא אדרנלין בזירה מקורה וחשוכה – חוויה אדירה לקבוצות סטודנטים, ימי הולדת וחברים.",
+      "ar": "مغامرة ليزر تاغ جماعية حماسية داخل صالة مجهزة، رائعة لمجموعات الطلاب والأصدقاء.",
+      "en": "High-energy indoor laser tag arena for teams—an exhilarating group activity for student squads and friends."
+    },
+    "category": "games",
+    "neighborhood": { "he": "תלפיות", "ar": "تلبيوت", "en": "Talpiot" },
+    "address": { "he": "אזור התעשייה תלפיות, פייר קניג 26, ירושלים", "ar": "بيير كونيغ 26، تلبيوت، القدس", "en": "26 Pierre Koenig St, Talpiot, Jerusalem" },
+    "lat": 31.7532,
+    "lng": 35.2134,
+    "estimatedPrice": 85,
+    "priceVerifiedNote": {
+      "he": "מחיר משוער לשחקן לשני מקצים (תלוי בגודל הקבוצה)",
+      "ar": "سعر تقديري للاعب لجولتين",
+      "en": "Estimated per player for two sessions (varies by group size)"
+    },
+    "durationMinutes": 75,
+    "suitableFor": ["friends", "family", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "12:00", "close": "22:30" },
+        "1": { "open": "12:00", "close": "22:30" },
+        "2": { "open": "12:00", "close": "22:30" },
+        "3": { "open": "12:00", "close": "22:30" },
+        "4": { "open": "12:00", "close": "23:00" },
+        "5": { "open": "10:00", "close": "15:00" },
+        "6": { "open": "20:00", "close": "23:30" }
+      },
+      "note": {
+        "he": "שעות פעילות משוערות; נדרש תיאום לקבוצות.",
+        "ar": "ساعات تقريبية؛ يُنصح بالتنسيق المسبق للمجموعات.",
+        "en": "Approximate hours; advance booking recommended for groups."
+      }
+    },
+    "setting": "indoor",
+    "image": "/images/games_hangout.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7532,35.2134",
+    "reservation": {
+      "required": "required",
+      "note": { "he": "מומלץ / נדרש לתאם מראש זמינות בזירה", "ar": "يُلزم الحجز المسبق للتأكد من توفر الساحة", "en": "Advance reservation required" }
+    },
+    "studentDiscount": null,
+    "tags": ["indoor", "group-fun", "adrenaline"]
+  },
+  {
+    "id": "ramat-rachel-olive-grove",
+    "name": {
+      "he": "מצפה יאיר וחורשת עצי הזית – רמת רחל",
+      "ar": "مطل وبستان الزيتون – رمات راحيل",
+      "en": "Ramat Rachel Olive Grove & Scenic Overlook"
+    },
+    "description": {
+      "he": "חורשת זיתים שלווה עם פסלי עמודים ותצפית מדהימה לכיוון בית לחם, ההרודיון ומדבר יהודה – מקום שקט ומרווח.",
+      "ar": "بستان زيتون هادئ مع إطلالة بانورامية رائعة نحو بيت لحم وتلال الصحراء.",
+      "en": "Peaceful hillside olive grove and monumental stone columns overlooking Bethlehem, Herodium, and the Judean hills."
+    },
+    "category": "nature",
+    "neighborhood": { "he": "ארנונה / רמת רחל", "ar": "أرنونا / رمات راحيل", "en": "Arnona / Ramat Rachel" },
+    "address": { "he": "קיבוץ רמת רחל, דרום ירושלים", "ar": "رمات راحيل، جنوب القدس", "en": "Kibbutz Ramat Rachel, South Jerusalem" },
+    "lat": 31.7399,
+    "lng": 35.2179,
+    "estimatedPrice": 0,
+    "priceVerifiedNote": {
+      "he": "כניסה חופשית למצפה ולחורשה",
+      "ar": "دخول مجاني للمطل وبستان الزيتون",
+      "en": "Free access to the overlook and olive grove"
+    },
+    "durationMinutes": 55,
+    "suitableFor": ["alone", "couple", "friends", "family"],
+    "openingHours": {
+      "is24Hours": true,
+      "verified": true,
+      "note": {
+        "he": "אתר פתוח בכל שעה; יפה במיוחד בשעת אחה\"צ ושקיעה.",
+        "ar": "مفتوح دائماً؛ رائع خصوصاً في وقت العصر والغروب.",
+        "en": "Open 24/7; stunning in late afternoon golden light."
+      }
+    },
+    "setting": "outdoor",
+    "image": "/images/ein_kerem_village.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7399,35.2179",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה", "ar": "لا حاجة للحجز", "en": "No reservation needed" }
+    },
+    "studentDiscount": null,
+    "tags": ["free", "olive-trees", "sunset", "shabbat-open"]
+  },
+  {
+    "id": "pizza-flora-shuk",
+    "name": {
+      "he": "פיצה פלורה – פיצה רומאית בנחלאות",
+      "ar": "بيتزا فلورا – بيتزا إيطالية في نحلاؤوت",
+      "en": "Pizza Flora – Roman-Style Pizza in Nachlaot"
+    },
+    "description": {
+      "he": "פיצה פריכה וטרייה בסמטה קסומה ליד השוק, פתוחה לצהריים ולערב עם אווירה סטודנטיאלית חמה.",
+      "ar": "بيتزا إيطالية مقرمشة وطازجة في زقاق جميل قرب السوق بأجواء شبابية دافئة.",
+      "en": "Crispy Roman-style sourdough pizza served in a lively Nachlaot alleyway—popular for casual student dinners."
+    },
+    "category": "food",
+    "neighborhood": { "he": "נחלאות", "ar": "نحلاؤوت", "en": "Nachlaot" },
+    "address": { "he": "עץ חיים / אגריפס 64, ירושלים", "ar": "أغريباس 64، القدس", "en": "64 Agrippas St, Jerusalem" },
+    "lat": 31.7848,
+    "lng": 35.2110,
+    "estimatedPrice": 52,
+    "priceVerifiedNote": {
+      "he": "מחיר משוער למנת פיצה אישית ושתייה",
+      "ar": "سعر تقديري لبيتزا شخصية ومشروب",
+      "en": "Estimated for personal pizza & drink"
+    },
+    "durationMinutes": 50,
+    "suitableFor": ["alone", "couple", "friends", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "12:00", "close": "23:00" },
+        "1": { "open": "12:00", "close": "23:00" },
+        "2": { "open": "12:00", "close": "23:00" },
+        "3": { "open": "12:00", "close": "23:00" },
+        "4": { "open": "12:00", "close": "23:30" },
+        "5": { "open": "11:00", "close": "14:30" },
+        "6": { "open": "20:30", "close": "23:30" }
+      },
+      "note": {
+        "he": "שעות פעילות משוערות (כשר, נפתח במוצ\"ש).",
+        "ar": "ساعات تقريبية (يغلق السبت ويفتح مساءً).",
+        "en": "Approximate hours (kosher, reopens Saturday evening)."
+      }
+    },
+    "setting": "both",
+    "image": "/images/mahane_yehuda.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7848,35.2110",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "לרוב ללא הזמנה מראש", "ar": "عادة بدون حجز", "en": "Usually walk-in" }
+    },
+    "studentDiscount": null,
+    "tags": ["pizza", "student-vibe", "evening"]
+  },
+  {
+    "id": "malabi-shuk-treat",
+    "name": {
+      "he": "מלבי וכוס תה נענע בשוק / נחלת שבעה",
+      "ar": "مهلبية وشاي بالنعناع في وسط المدينة",
+      "en": "Malabi & Mint Tea Stop – Central Jerusalem"
+    },
+    "description": {
+      "he": "קינוח ירושלמי קליל וקריר של מלבי עם סירופ ורדים, קוקוס ובוטנים – פינוק מושלם בתקציב סטודנטים של עד 25 ₪.",
+      "ar": "حلوى مهلبية منعشة بماء الورد والفستق وجوز الهند – تحلية خفيفة ومثالية لميزانية الطلاب.",
+      "en": "Refreshing Jerusalem malabi topped with rosewater syrup, coconut, and crushed peanuts—an ideal under-25 ILS sweet treat."
+    },
+    "category": "desserts",
+    "neighborhood": { "he": "נחלת שבעה / מרכז העיר", "ar": "نحلات شيفعاه / وسط المدينة", "en": "Nahalat Shiva / City Center" },
+    "address": { "he": "יואל משה סלומון 12, ירושלים", "ar": "يوئيل موشيه سولومون 12، القدس", "en": "12 Yoel Moshe Salomon St, Jerusalem" },
+    "lat": 31.7801,
+    "lng": 35.2211,
+    "estimatedPrice": 22,
+    "priceVerifiedNote": {
+      "he": "מחיר משוער לקינוח מלבי",
+      "ar": "سعر تقديري لطبق مهلبية",
+      "en": "Estimated for a bowl of malabi"
+    },
+    "durationMinutes": 25,
+    "suitableFor": ["alone", "couple", "friends", "family", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "12:00", "close": "23:00" },
+        "1": { "open": "12:00", "close": "23:00" },
+        "2": { "open": "12:00", "close": "23:00" },
+        "3": { "open": "12:00", "close": "23:00" },
+        "4": { "open": "12:00", "close": "23:30" },
+        "5": { "open": "11:00", "close": "14:30" },
+        "6": { "open": "20:30", "close": "23:30" }
+      },
+      "note": {
+        "he": "שעות פעילות משוערות; יש לבדוק בשישי/מוצ\"ש.",
+        "ar": "ساعات تقريبية؛ تحقق يوم الجمعة ومساء السبت.",
+        "en": "Approximate hours; verify Friday/Saturday night."
+      }
+    },
+    "setting": "both",
+    "image": "/images/desserts_bakery.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7801,35.2211",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה", "ar": "لا حاجة للحجز", "en": "No reservation needed" }
+    },
+    "studentDiscount": null,
+    "tags": ["budget", "quick-treat", "sweet"]
+  },
+  {
+    "id": "jerusalem-music-center-mishkenot",
+    "name": {
+      "he": "טרסת משכנות שאננים וקפה תצפית",
+      "ar": "شرفة مشكينوت شعنانيم ومقهى الإطلالة",
+      "en": "Mishkenot Sha'ananim Terrace & Sunset Coffee"
+    },
+    "description": {
+      "he": "קפה או כוס יין במרפסת האבן מעל גיא בן הינום מול מגדל דוד והעיר העתיקה – אחד הדייטים הקלאסיים והיפים בעיר.",
+      "ar": "قهوة أو مشروب على شرفة حجرية مطلة على قلعة داود والبلدة القديمة – من أجمل أماكن المواعيد في القدس.",
+      "en": "Stone terrace coffee or evening drink perched above the Hinnom Valley facing Tower of David—one of Jerusalem's loveliest date spots."
+    },
+    "category": "romantic",
+    "neighborhood": { "he": "משכנות שאננים / ימין משה", "ar": "مشكينوت شعنانيم / يمين موشيه", "en": "Mishkenot Sha'ananim / Yemin Moshe" },
+    "address": { "he": "ימין משה, משכנות שאננים, ירושלים", "ar": "مشكينوت شعنانيم، القدس", "en": "Mishkenot Sha'ananim, Jerusalem" },
+    "lat": 31.7712,
+    "lng": 35.2248,
+    "estimatedPrice": 65,
+    "priceVerifiedNote": {
+      "he": "מחיר משוער למשקה ומנה קטנה במרפסת",
+      "ar": "سعر تقديري لمشروب وطبق خفيف على الشرفة",
+      "en": "Estimated for a drink and light snack on the terrace"
+    },
+    "durationMinutes": 75,
+    "suitableFor": ["couple", "friends"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "09:00", "close": "22:00" },
+        "1": { "open": "09:00", "close": "22:00" },
+        "2": { "open": "09:00", "close": "22:00" },
+        "3": { "open": "09:00", "close": "22:00" },
+        "4": { "open": "09:00", "close": "22:30" },
+        "5": { "open": "09:00", "close": "14:30" },
+        "6": null
+      },
+      "note": {
+        "he": "שעות משוערות; יש לבדוק שעות פתיחה עונתיות של בית הקפה במתחם.",
+        "ar": "ساعات تقريبية؛ تحقق من ساعات المقهى الموسمية.",
+        "en": "Approximate hours; verify seasonal cafe hours."
+      }
+    },
+    "setting": "both",
+    "image": "/images/yemin_moshe_romantic.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7712,35.2248",
+    "reservation": {
+      "required": "recommended",
+      "note": { "he": "מומלץ להזמין שולחן לשקיעה", "ar": "يُنصح بحجز طاولة لوقت الغروب", "en": "Recommended to book a table for sunset" }
+    },
+    "studentDiscount": null,
+    "tags": ["sunset", "date-night", "viewpoint"]
+  },
+  {
+    "id": "sam-spiegel-cinema-talpiot",
+    "name": {
+      "he": "בית הספר סם שפיגל / לב סמדר – קולנוע בוטיק",
+      "ar": "سينما ليف سمادار التاريخية – المستعمرة الألمانية",
+      "en": "Lev Smadar Historic Cinema – German Colony"
+    },
+    "description": {
+      "he": "בית קולנוע היסטורי וקסום משנות ה-20 במושבה הגרמנית עם חצר אבן, בית קפה וסרטים איכותיים.",
+      "ar": "سينما تاريخية ساحرة منذ العشرينات في المستعمرة الألمانية مع فناء حجري ومقهى وأفلام مميزة.",
+      "en": "Beloved 1920s historic neighborhood cinema in the German Colony featuring a stone courtyard cafe and curated films."
+    },
+    "category": "culture",
+    "neighborhood": { "he": "המושבה הגרמנית", "ar": "المستعمرة الألمانية", "en": "German Colony" },
+    "address": { "he": "לויד ג'ורג' 4, ירושלים", "ar": "لويد جورج 4، المستعمرة الألمانية، القدس", "en": "4 Lloyd George St, German Colony, Jerusalem" },
+    "lat": 31.7629,
+    "lng": 35.2202,
+    "estimatedPrice": 46,
+    "priceVerifiedNote": {
+      "he": "מחיר משוער לכרטיס סרט (הנחות סטודנטים/צעירים עשויות לחול – יש לבדוק בקופה)",
+      "ar": "سعر تقديري لتذكرة فيلم",
+      "en": "Estimated movie ticket price"
+    },
+    "durationMinutes": 120,
+    "suitableFor": ["alone", "couple", "friends"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "11:00", "close": "22:30" },
+        "1": { "open": "11:00", "close": "22:30" },
+        "2": { "open": "11:00", "close": "22:30" },
+        "3": { "open": "11:00", "close": "22:30" },
+        "4": { "open": "11:00", "close": "23:00" },
+        "5": { "open": "11:00", "close": "23:00" },
+        "6": { "open": "11:00", "close": "23:00" }
+      },
+      "note": {
+        "he": "שעות לפי לוח ההקרנות היומי (פתוח בסופי שבוע).",
+        "ar": "حسب جدول العروض اليومي (مفتوح في عطلة نهاية الأسبوع).",
+        "en": "Follows daily screening schedule (open weekends)."
+      }
+    },
+    "setting": "indoor",
+    "image": "/images/first_station.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7629,35.2202",
+    "reservation": {
+      "required": "recommended",
+      "note": { "he": "מומלץ להזמין כרטיס מראש לערבים ולסופ\"ש", "ar": "يُنصح بحجز التذاكر مسبقاً في المساء", "en": "Recommended to book evening & weekend seats" }
+    },
+    "studentDiscount": null,
+    "tags": ["indoor", "cinema", "shabbat-open", "historic"]
+  },
+  {
+    "id": "beit-mazia-student-study",
+    "name": {
+      "he": "קפה ומדשאות קמפוס גבעת רם – לימוד בשמש",
+      "ar": "مروج ومقاهي حرم غفعات رام – دراسة تحت الشمس",
+      "en": "Givat Ram Campus Lawns & Student Study Patio"
+    },
+    "description": {
+      "he": "המדשאות הירוקות הרחבות של קמפוס ספרא לצד קפה סטודנטיאלי נגיש – אידיאלי לחזרה על חומר למבחן או עבודה בקבוצה.",
+      "ar": "المروج الخضراء الواسعة في حرم غفعات رام بجانب مقاهي الطلاب بأسعار مريحة للدراسة الجماعية.",
+      "en": "Broad green lawns and affordable campus coffee kiosks at Givat Ram—ideal for sunny group study or exam review."
+    },
+    "category": "studying",
+    "neighborhood": { "he": "גבעת רם", "ar": "غفعات رام", "en": "Givat Ram" },
+    "address": { "he": "קמפוס אדמונד י. ספרא, גבעת רם, ירושלים", "ar": "حرم صفرا، غفعات رام، القدس", "en": "Edmond J. Safra Campus, Givat Ram, Jerusalem" },
+    "lat": 31.7772,
+    "lng": 35.1984,
+    "estimatedPrice": 15,
+    "priceVerifiedNote": {
+      "he": "המדשאות חינם; ~₪15 לקפה סטודנטיאלי בקפיטריה",
+      "ar": "المروج مجانية؛ ~15 شيكل لقهوة في كافتيريا الجامعة",
+      "en": "Lawns are free; ~15 ILS optional for campus cafe coffee"
+    },
+    "durationMinutes": 60,
+    "suitableFor": ["alone", "friends", "student_group"],
+    "openingHours": {
+      "verified": false,
+      "schedule": {
+        "0": { "open": "07:30", "close": "20:00" },
+        "1": { "open": "07:30", "close": "20:00" },
+        "2": { "open": "07:30", "close": "20:00" },
+        "3": { "open": "07:30", "close": "20:00" },
+        "4": { "open": "07:30", "close": "20:00" },
+        "5": { "open": "08:00", "close": "14:00" },
+        "6": null
+      },
+      "note": {
+        "he": "שעות פעילות קמפוס משוערות (הקפיטריות סגורות בשבת).",
+        "ar": "ساعات الحرم الجامعي التقريبية.",
+        "en": "Approximate campus hours (cafeterias closed Saturday)."
+      }
+    },
+    "setting": "outdoor",
+    "image": "/images/study_library.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7772,35.1984",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה", "ar": "لا حاجة للحجز", "en": "No reservation needed" }
+    },
+    "studentDiscount": {
+      "verified": true,
+      "text": {
+        "he": "מחירי קפיטריות מפוקחים ומסובסדים לסטודנטים בתוך הקמפוס.",
+        "ar": "أسعار كافتيريا مدعومة ومخفضة للطلاب داخل الحرم الجامعي.",
+        "en": "Subsidized student-friendly pricing at campus cafeterias."
+      }
+    },
+    "tags": ["budget", "campus", "outdoor", "study"]
+  },
+  {
+    "id": "jerusalem-forest-trail",
+    "name": {
+      "he": "יער ירושלים – מסלול הליכה וריצת שטח",
+      "ar": "غابة القدس – مسار مشي وجري في الطبيعة",
+      "en": "Jerusalem Forest – Pine Trail & Nature Run"
+    },
+    "description": {
+      "he": "ריאה ירוקה רחבת ידיים עם עצי אורן, ברושים ותצפיות לעין כרם – מושלם לריצת בוקר, אופני הרים או פיקניק בצל.",
+      "ar": "رئة خضراء واسعة من أشجار الصنوبر وإطلالات نحو عين كارم، مثالية للجري الصباحي أو نزهة في الظل.",
+      "en": "Expansive pine-scented urban forest overlooking Ein Kerem—ideal for trail running, mountain biking, or a shaded picnic."
+    },
+    "category": "sports",
+    "neighborhood": { "he": "בית הכרם / עין כרם", "ar": "بيت هكيرم / عين كارم", "en": "Beit HaKerem / Ein Kerem" },
+    "address": { "he": "יער ירושלים (כניסה משדרות הרצל / יפה נוף)", "ar": "غابة القدس (مدخل يفيه نوف / هرتسل)", "en": "Jerusalem Forest (Yefe Nof / Herzl Blvd entrance)" },
+    "lat": 31.7743,
+    "lng": 35.1748,
+    "estimatedPrice": 0,
+    "priceVerifiedNote": {
+      "he": "כניסה חופשית לחלוטין",
+      "ar": "دخول مجاني بالكامل",
+      "en": "Completely free forest trails"
+    },
+    "durationMinutes": 75,
+    "suitableFor": ["alone", "couple", "friends", "family", "student_group"],
+    "openingHours": {
+      "is24Hours": true,
+      "verified": true,
+      "note": {
+        "he": "שטח פתוח 24/7; מומלץ לטייל ולרוץ בשעות האור בלבד.",
+        "ar": "مفتوحة دائماً؛ يُنصح بالمشي والجري في ساعات النهار فقط.",
+        "en": "Open 24/7; recommended during daylight hours only."
+      }
+    },
+    "setting": "outdoor",
+    "image": "/images/gazelle_valley_nature.jpg",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=31.7743,35.1748",
+    "reservation": {
+      "required": "none",
+      "note": { "he": "אין צורך בהזמנה", "ar": "لا حاجة للحجز", "en": "No reservation needed" }
+    },
+    "studentDiscount": null,
+    "tags": ["free", "trail-run", "forest", "shabbat-open"]
+  }
+]

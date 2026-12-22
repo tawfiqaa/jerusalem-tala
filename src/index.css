@@ -1,0 +1,137 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Heebo", system-ui, -apple-system, sans-serif;
+  --font-arabic: "IBM Plex Sans Arabic", "Heebo", system-ui, sans-serif;
+
+  --color-sand-50: #FAF6F0;
+  --color-sand-100: #F3ECE1;
+  --color-sand-200: #E7DCCB;
+  --color-sand-300: #D5C5AE;
+
+  --color-olive-50: #EFF4EB;
+  --color-olive-100: #DCE6D5;
+  --color-olive-500: #5A6F4C;
+  --color-olive-600: #4A5D3F;
+  --color-olive-700: #3A4A31;
+
+  --color-terracotta-50: #FCF0EB;
+  --color-terracotta-100: #F7DDD2;
+  --color-terracotta-500: #C86440;
+  --color-terracotta-600: #B55432;
+  --color-terracotta-700: #964225;
+
+  --color-stone-ink: #231E1A;
+  --color-stone-muted: #62584E;
+  --color-basalt-950: #161310;
+  --color-basalt-900: #211C18;
+  --color-basalt-800: #2B2520;
+  --color-basalt-700: #3A322B;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  html[lang="ar"] {
+    font-family: var(--font-arabic);
+  }
+
+  body {
+    background-color: var(--color-sand-50);
+    color: var(--color-stone-ink);
+    transition: background-color 220ms ease, color 220ms ease;
+    overflow-x: hidden;
+  }
+
+  .dark body {
+    background-color: var(--color-basalt-950);
+    color: #F5EFE7;
+  }
+}
+
+/* Custom Range Slider */
+input[type="range"].jeru-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 8px;
+  border-radius: 9999px;
+  background: var(--color-sand-200);
+  outline: none;
+}
+
+.dark input[type="range"].jeru-slider {
+  background: var(--color-basalt-700);
+}
+
+input[type="range"].jeru-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 9999px;
+  background: var(--color-terracotta-500);
+  border: 3px solid #ffffff;
+  box-shadow: 0 2px 8px rgba(35, 30, 26, 0.25);
+  cursor: pointer;
+  transition: transform 150ms ease;
+}
+
+input[type="range"].jeru-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+}
+
+/* Subtle Jerusalem stone grain overlay for hero & cards */
+.stone-surface {
+  background-image: radial-gradient(rgba(195, 93, 56, 0.04) 1px, transparent 0);
+  background-size: 20px 20px;
+}
+
+/* Smooth fade-slide animation */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeSlideUp 320ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Leaflet styling refinements */
+.leaflet-container {
+  font-family: inherit !important;
+  border-radius: 1.25rem;
+  z-index: 10;
+}
+
+.dark .leaflet-tile-pane {
+  filter: brightness(0.82) contrast(1.06) saturate(0.88);
+}
+
+.dark .leaflet-popup-content-wrapper,
+.dark .leaflet-popup-tip {
+  background: #211C18;
+  color: #F5EFE7;
+  border: 1px solid #3A322B;
+}
+
+/* Hide scrollbars cleanly for horizontal filter chips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
